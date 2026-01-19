@@ -1,0 +1,1123 @@
+user_id,video_id,watched_at,watched_seconds,watch_percentage,video_topic,liked,shared,commented,comment_text,country,age_group,gender,channel_name,rating
+U001,VID437,01-07-2024 00:58,4955,87.1,algorithms,1,1,0,,Japan,55+,male,Algorithms ,5
+U001,VID446,02-07-2024 13:41,2829,81.4,algorithms,0,1,0,,Japan,55+,male,Algorithms Academy,4.8
+U001,VID436,07-07-2024 22:37,3448,90.9,algorithms,1,0,0,,Japan,55+,male,Algorithms Academy,5
+U001,VID244,15-07-2024 19:15,3687,91.7,web development,0,0,0,,Japan,55+,male,Web Development ,4.2
+U001,VID118,17-07-2024 22:05,812,97.6,statistics,1,0,0,,Japan,55+,male,Statistics Studio,5
+U001,VID123,20-07-2024 17:55,1476,57.4,statistics,1,1,0,,Japan,55+,male,Statistics Hub,4
+U001,VID120,26-07-2024 06:16,1202,50.6,statistics,1,0,0,,Japan,55+,male,Statistics Hub,3.5
+U001,VID441,29-07-2024 17:33,2531,67.5,algorithms,0,0,0,,Japan,55+,male,Algorithms Hub,3.5
+U001,VID393,31-07-2024 06:27,5366,66.7,blockchain,1,0,0,,Japan,55+,male,Blockchain ,4.5
+U001,VID452,03-08-2024 02:49,5017,82.1,algorithms,1,0,0,,Japan,55+,male,Algorithms Academy,5
+U002,VID916,16-09-2024 22:39,1125,61.4,docker kubernetes,1,1,0,,United States,55+,female,Docker Kubernetes ,4.8
+U002,VID896,21-09-2024 13:59,3105,89.2,docker kubernetes,1,1,0,,United States,55+,female,Docker Kubernetes ,5
+U002,VID794,24-09-2024 22:33,593,73.3,game development,1,0,0,,United States,55+,female,Game Development Lab,5
+U002,VID796,25-09-2024 03:33,767,60,game development,1,0,0,,United States,55+,female,Game Development Academy,3.7
+U002,VID806,02-10-2024 06:06,4292,81.8,game development,1,0,0,,United States,55+,female,Game Development Lab,4.7
+U002,VID789,10-10-2024 05:32,3701,91.5,game development,1,0,0,,United States,55+,female,Game Development Tutorials,5
+U002,VID786,15-10-2024 11:00,4068,64.3,game development,0,0,0,,United States,55+,female,Game Development Academy,2.7
+U002,VID801,19-10-2024 07:51,7952,99.6,game development,0,0,0,,United States,55+,female,Game Development Academy,4.9
+U002,VID893,25-10-2024 10:17,1571,100,docker kubernetes,1,1,1,Awesome tutorial!,United States,55+,female,Docker Kubernetes Academy,5
+U002,VID606,01-11-2024 21:56,6888,59,big data,1,1,0,,United States,55+,female,Big Data Hub,4.2
+U002,VID058,09-11-2024 02:22,7110,98.4,machine learning,1,0,0,,United States,55+,female,Machine Learning Hub,5
+U002,VID583,14-11-2024 20:35,1655,75,big data,1,0,0,,United States,55+,female,Big Data Lab,4.6
+U002,VID294,20-11-2024 17:46,945,91.4,backend,0,0,0,,United States,55+,female,Backend Lab,4.8
+U003,VID600,18-11-2024 06:13,2878,76.3,big data,1,0,0,,Australia,35-44,male,Big Data Academy,4.8
+U003,VID941,24-11-2024 15:43,5372,76.2,interview prep,1,1,0,,Australia,35-44,male,Interview Prep Lab,5
+U003,VID927,27-11-2024 11:11,1430,83.1,interview prep,0,0,0,,Australia,35-44,male,Interview Prep Hub,3.8
+U003,VID740,28-11-2024 19:16,1683,85.6,iot,0,0,0,,Australia,35-44,male,Iot ,4.8
+U003,VID739,01-12-2024 06:43,5912,86.7,iot,1,0,0,,Australia,35-44,male,Iot ,5
+U003,VID580,02-12-2024 13:28,3855,74.1,big data,1,0,0,,Australia,35-44,male,Big Data ,4.6
+U003,VID738,05-12-2024 14:13,4757,93.7,iot,1,1,0,,Australia,35-44,male,Iot Lab,5
+U003,VID928,10-12-2024 11:34,1711,45.6,interview prep,1,0,0,,Australia,35-44,male,Interview Prep Tutorials,3
+U003,VID920,13-12-2024 05:13,1526,64.7,interview prep,0,1,0,,Australia,35-44,male,Interview Prep Hub,3.8
+U003,VID748,16-12-2024 21:49,1746,85,iot,1,0,0,,Australia,35-44,male,Iot Tutorials,4.7
+U004,VID550,09-05-2024 14:39,3909,97.1,computer vision,1,1,0,,Spain,35-44,female,Computer Vision Lab,5
+U004,VID385,13-05-2024 04:06,3104,69.2,blockchain,0,0,0,,Spain,35-44,female,Blockchain Studio,3.6
+U004,VID735,17-05-2024 01:40,1091,67.1,iot,0,0,0,,Spain,35-44,female,Iot Academy,3.2
+U004,VID743,24-05-2024 11:05,2005,82.4,iot,0,1,0,,Spain,35-44,female,Iot Hub,5
+U004,VID540,25-05-2024 14:25,2397,53.4,computer vision,0,1,0,,Spain,35-44,female,Computer Vision ,3
+U004,VID571,27-05-2024 00:00,5759,80.1,computer vision,1,1,0,,Spain,35-44,female,Computer Vision Tutorials,5
+U004,VID534,30-05-2024 01:18,3470,59.9,computer vision,1,0,0,,Spain,35-44,female,Computer Vision Studio,4.5
+U004,VID535,04-06-2024 22:23,1901,68.6,computer vision,0,0,0,,Spain,35-44,female,Computer Vision Studio,3.3
+U004,VID555,09-06-2024 18:06,2454,84.6,computer vision,1,0,1,"Thanks, cleared my doubt.",Spain,35-44,female,Computer Vision Hub,5
+U004,VID754,13-06-2024 21:55,2682,68.2,iot,1,1,0,,Spain,35-44,female,Iot Hub,4.2
+U004,VID742,19-06-2024 23:44,11061,100,iot,1,0,0,,Spain,35-44,female,Iot Studio,5
+U005,VID452,07-10-2024 16:15,2627,43,algorithms,0,0,0,,Germany,25-34,female,Algorithms Academy,1.7
+U005,VID597,09-10-2024 06:51,2749,64.8,big data,1,0,0,,Germany,25-34,female,Big Data Academy,4
+U005,VID717,16-10-2024 11:51,5680,94.9,robotics,1,0,0,,Germany,25-34,female,Robotics Tutorials,5
+U005,VID585,21-10-2024 03:22,6400,62.1,big data,0,0,0,,Germany,25-34,female,Big Data Academy,3.3
+U005,VID041,25-10-2024 07:19,1830,58.2,machine learning,0,0,0,,Germany,25-34,female,Machine Learning Studio,2.4
+U005,VID721,29-10-2024 09:35,2093,80.5,robotics,1,0,0,,Germany,25-34,female,Robotics Studio,4.3
+U005,VID711,30-10-2024 12:11,5104,100,robotics,1,0,1,Great explanation!,Germany,25-34,female,Robotics Lab,5
+U005,VID986,31-10-2024 17:56,7202,76.3,ethics in ai,1,1,0,,Germany,25-34,female,Ethics In Ai Studio,5
+U005,VID731,05-11-2024 06:32,4589,66.7,robotics,1,0,0,,Germany,25-34,female,Robotics Academy,4.1
+U005,VID603,07-11-2024 20:01,4020,92.7,big data,1,0,0,,Germany,25-34,female,Big Data ,4.6
+U005,VID726,12-11-2024 07:43,3281,85.5,robotics,1,0,0,,Germany,25-34,female,Robotics Tutorials,4.6
+U005,VID451,14-11-2024 06:20,7313,91.7,algorithms,1,0,0,,Germany,25-34,female,Algorithms Lab,5
+U005,VID445,17-11-2024 04:53,4606,100,algorithms,1,1,0,,Germany,25-34,female,Algorithms Academy,5
+U005,VID724,20-11-2024 13:55,2357,67.1,robotics,1,0,1,Great explanation!,Germany,25-34,female,Robotics Tutorials,4.5
+U006,VID692,03-03-2024 16:54,3185,97.3,mathematics,0,0,0,,United States,25-34,female,Mathematics Academy,4.8
+U006,VID156,05-03-2024 08:32,1622,100,data visualization,1,0,0,,United States,25-34,female,Data Visualization Lab,4.9
+U006,VID166,10-03-2024 21:27,2342,63.2,data visualization,0,1,0,,United States,25-34,female,Data Visualization Studio,3.1
+U006,VID148,12-03-2024 08:10,3817,88.1,data visualization,1,0,0,,United States,25-34,female,Data Visualization ,4.8
+U006,VID635,16-03-2024 21:44,3621,76.2,software engineering,0,0,0,,United States,25-34,female,Software Engineering Lab,4.1
+U006,VID693,18-03-2024 10:28,1821,25.6,mathematics,1,0,0,,United States,25-34,female,Mathematics Studio,1.7
+U006,VID641,27-03-2024 14:11,1935,49,software engineering,0,1,0,,United States,25-34,female,Software Engineering Lab,2.6
+U006,VID646,05-04-2024 04:11,3077,71.8,software engineering,0,0,1,Could you cover this in more detail?,United States,25-34,female,Software Engineering Hub,4
+U006,VID157,10-04-2024 22:12,1883,81.5,data visualization,1,0,1,Could you cover this in more detail?,United States,25-34,female,Data Visualization ,5
+U006,VID142,13-04-2024 11:22,3789,75.6,data visualization,0,1,0,,United States,25-34,female,Data Visualization Academy,3.9
+U007,VID558,04-11-2024 19:10,1358,84.3,computer vision,1,0,0,,United States,35-44,female,Computer Vision Academy,5
+U007,VID538,06-11-2024 15:27,3012,57.2,computer vision,0,0,0,,United States,35-44,female,Computer Vision ,2.5
+U007,VID534,15-11-2024 00:14,3759,64.9,computer vision,1,0,0,,United States,35-44,female,Computer Vision Hub,4.2
+U007,VID130,20-11-2024 06:18,1659,90.2,statistics,0,0,0,,United States,35-44,female,Statistics Studio,4.5
+U007,VID368,23-11-2024 19:14,5560,100,cybersecurity,0,0,0,,United States,35-44,female,Cybersecurity Academy,4.4
+U007,VID363,28-11-2024 22:36,1851,48.4,cybersecurity,0,0,0,,United States,35-44,female,Cybersecurity Hub,2.9
+U007,VID380,02-12-2024 08:20,5271,94.4,cybersecurity,1,0,0,,United States,35-44,female,Cybersecurity Academy,5
+U007,VID361,03-12-2024 18:29,6243,99.5,cybersecurity,1,0,0,,United States,35-44,female,Cybersecurity Tutorials,5
+U007,VID122,06-12-2024 20:58,6210,100,statistics,1,0,0,,United States,35-44,female,Statistics Studio,4.8
+U008,VID691,07-11-2024 05:21,1495,75.7,mathematics,1,0,0,,United States,35-44,male,Mathematics Tutorials,4.6
+U008,VID959,12-11-2024 14:40,1168,56.6,career guidance,1,1,0,,United States,35-44,male,Career Guidance ,3.2
+U008,VID567,13-11-2024 08:03,822,84.9,computer vision,1,1,0,,United States,35-44,male,Computer Vision Studio,5
+U008,VID673,17-11-2024 18:10,2199,77.8,testing qa,1,0,0,,United States,35-44,male,Testing Qa Hub,4.7
+U008,VID663,22-11-2024 06:06,2116,76.9,testing qa,1,0,1,Great explanation!,United States,35-44,male,Testing Qa Studio,4.4
+U008,VID903,25-11-2024 05:14,7814,77.2,docker kubernetes,1,0,0,,United States,35-44,male,Docker Kubernetes Studio,5
+U008,VID678,26-11-2024 12:30,2318,72.8,testing qa,0,0,0,,United States,35-44,male,Testing Qa Hub,4.5
+U008,VID547,28-11-2024 07:01,1063,77.7,computer vision,0,0,1,Awesome tutorial!,United States,35-44,male,Computer Vision ,5
+U008,VID674,05-12-2024 14:52,3153,76.9,testing qa,1,1,0,,United States,35-44,male,Testing Qa Studio,5
+U008,VID672,10-12-2024 21:52,5989,91.6,testing qa,1,0,0,,United States,35-44,male,Testing Qa ,5
+U008,VID662,17-12-2024 08:21,3911,63.4,testing qa,1,0,0,,United States,35-44,male,Testing Qa ,4
+U009,VID713,16-08-2024 14:51,3797,68.5,robotics,1,0,0,,Brazil,25-34,male,Robotics ,4.2
+U009,VID716,24-08-2024 08:29,5838,87.5,robotics,0,0,0,,Brazil,25-34,male,Robotics Academy,4.2
+U009,VID198,30-08-2024 03:12,5002,97.6,sql databases,1,0,0,,Brazil,25-34,male,Sql Databases Lab,5
+U009,VID806,31-08-2024 12:11,3600,68.6,game development,0,0,0,,Brazil,25-34,male,Game Development ,3.4
+U009,VID175,06-09-2024 14:28,905,81,sql databases,1,0,0,,Brazil,25-34,male,Sql Databases Hub,5
+U009,VID787,09-09-2024 13:06,877,57.4,game development,0,0,0,,Brazil,25-34,male,Game Development Lab,3.5
+U009,VID200,15-09-2024 07:32,6999,60.6,sql databases,0,0,0,,Brazil,25-34,male,Sql Databases ,3.2
+U009,VID194,20-09-2024 00:56,1544,75.8,sql databases,0,0,0,,Brazil,25-34,male,Sql Databases Hub,3.8
+U009,VID174,28-09-2024 02:42,3331,66.8,sql databases,1,0,1,"Thanks, cleared my doubt.",Brazil,25-34,male,Sql Databases Hub,4.5
+U009,VID731,04-10-2024 05:01,6399,93,robotics,1,1,0,,Brazil,25-34,male,Robotics Tutorials,5
+U009,VID798,09-10-2024 09:24,1411,60.8,game development,1,0,0,,Brazil,25-34,male,Game Development Tutorials,3.5
+U009,VID559,14-10-2024 13:49,1642,61.3,computer vision,0,0,0,,Brazil,25-34,male,Computer Vision Studio,2.8
+U009,VID696,15-10-2024 08:10,1013,68.8,mathematics,0,0,0,,Brazil,25-34,male,Mathematics ,3.8
+U009,VID197,23-10-2024 08:56,2475,76.3,sql databases,1,0,0,,Brazil,25-34,male,Sql Databases ,4.7
+U010,VID935,24-12-2024 10:01,5263,87.1,interview prep,1,1,0,,United Kingdom,25-34,male,Interview Prep Lab,5
+U010,VID934,29-12-2024 08:44,1158,82.9,interview prep,0,0,0,,United Kingdom,25-34,male,Interview Prep Hub,3.7
+U010,VID050,04-01-2025 09:43,2286,91.4,machine learning,1,0,0,,United Kingdom,25-34,male,Machine Learning ,5
+U010,VID069,06-01-2025 09:59,4929,63.4,machine learning,1,0,0,,United Kingdom,25-34,male,Machine Learning Studio,3.7
+U010,VID939,13-01-2025 01:12,1024,98.9,interview prep,1,0,0,,United Kingdom,25-34,male,Interview Prep Academy,5
+U010,VID079,18-01-2025 07:05,2813,71.4,machine learning,1,0,0,,United Kingdom,25-34,male,Machine Learning Hub,4
+U010,VID932,23-01-2025 21:27,2108,74.1,interview prep,1,1,0,,United Kingdom,25-34,male,Interview Prep Academy,4.4
+U010,VID076,31-01-2025 04:30,1213,77.2,machine learning,1,0,0,,United Kingdom,25-34,male,Machine Learning Studio,4.4
+U010,VID831,05-02-2025 12:47,3578,62.4,ui/ux design,1,0,0,,United Kingdom,25-34,male,Ui/ux Design Tutorials,3.9
+U010,VID931,12-02-2025 12:33,5012,97.5,interview prep,1,0,0,,United Kingdom,25-34,male,Interview Prep Studio,5
+U011,VID394,09-08-2024 20:27,2435,48.3,blockchain,1,0,0,,Brazil,35-44,male,Blockchain Academy,3
+U011,VID872,12-08-2024 03:38,6264,68.2,linux bash,1,0,0,,Brazil,35-44,male,Linux Bash Hub,4.4
+U011,VID387,17-08-2024 09:30,5048,63.9,blockchain,1,0,0,,Brazil,35-44,male,Blockchain Lab,4.8
+U011,VID875,21-08-2024 00:25,4262,81.1,linux bash,1,0,0,,Brazil,35-44,male,Linux Bash ,5
+U011,VID885,27-08-2024 07:27,1640,66.1,linux bash,0,0,0,,Brazil,35-44,male,Linux Bash Studio,3.3
+U011,VID903,30-08-2024 18:28,8704,86,docker kubernetes,0,0,0,,Brazil,35-44,male,Docker Kubernetes Hub,3.7
+U011,VID877,04-09-2024 10:40,4791,91.2,linux bash,1,1,0,,Brazil,35-44,male,Linux Bash ,5
+U011,VID388,10-09-2024 21:16,1631,63.1,blockchain,1,0,0,,Brazil,35-44,male,Blockchain Tutorials,4
+U011,VID894,12-09-2024 04:26,931,65.4,docker kubernetes,1,0,0,,Brazil,35-44,male,Docker Kubernetes Tutorials,3.9
+U011,VID898,14-09-2024 09:53,5157,67.6,docker kubernetes,1,1,0,,Brazil,35-44,male,Docker Kubernetes ,4.7
+U011,VID908,20-09-2024 02:46,6375,70.6,docker kubernetes,1,1,0,,Brazil,35-44,male,Docker Kubernetes Tutorials,4.7
+U011,VID866,28-09-2024 08:21,1329,80,linux bash,1,0,0,,Brazil,35-44,male,Linux Bash Hub,4.8
+U012,VID621,11-10-2024 15:25,3918,96.6,distributed systems,1,0,1,Could you cover this in more detail?,Canada,18-24,female,Distributed Systems Studio,5
+U012,VID347,17-10-2024 17:02,3167,67.8,devops,0,0,0,,Canada,18-24,female,Devops Hub,3.7
+U012,VID465,25-10-2024 21:30,5198,60.2,system design,1,0,0,,Canada,18-24,female,System Design Hub,3.7
+U012,VID344,30-10-2024 14:53,1363,65,devops,0,0,0,,Canada,18-24,female,Devops ,3.7
+U012,VID343,03-11-2024 05:48,5012,71.8,devops,0,0,0,,Canada,18-24,female,Devops Lab,3.5
+U012,VID332,03-11-2024 19:27,5639,72.7,devops,1,0,0,,Canada,18-24,female,Devops Lab,4.1
+U012,VID339,06-11-2024 03:44,3589,57.1,devops,0,0,0,,Canada,18-24,female,Devops Studio,3.1
+U012,VID341,07-11-2024 19:32,9051,89.3,devops,1,1,0,,Canada,18-24,female,Devops ,5
+U012,VID614,15-11-2024 23:06,1687,82.3,distributed systems,1,0,0,,Canada,18-24,female,Distributed Systems Lab,4.4
+U013,VID732,06-09-2024 19:30,5879,97.4,robotics,1,1,0,,United States,25-34,female,Robotics Tutorials,5
+U013,VID710,13-09-2024 14:46,2419,79.2,robotics,0,0,0,,United States,25-34,female,Robotics Lab,3.4
+U013,VID548,17-09-2024 16:17,5518,100,computer vision,1,0,0,,United States,25-34,female,Computer Vision Tutorials,5
+U013,VID537,19-09-2024 11:05,3771,100,computer vision,1,1,0,,United States,25-34,female,Computer Vision Studio,5
+U013,VID261,27-09-2024 15:16,2174,92.7,frontend,1,1,1,Could you cover this in more detail?,United States,25-34,female,Frontend Hub,5
+U013,VID570,29-09-2024 06:18,3552,80.1,computer vision,0,1,0,,United States,25-34,female,Computer Vision Hub,3.9
+U013,VID729,05-10-2024 00:11,2023,88.9,robotics,0,0,0,,United States,25-34,female,Robotics Lab,4.6
+U013,VID646,07-10-2024 17:51,2451,57.2,software engineering,0,0,0,,United States,25-34,female,Software Engineering Tutorials,3.2
+U013,VID721,08-10-2024 10:18,1903,73.2,robotics,1,0,0,,United States,25-34,female,Robotics Academy,4.1
+U013,VID017,13-10-2024 01:37,2277,67.7,data science,1,0,0,,United States,25-34,female,Data Science Academy,4
+U013,VID722,21-10-2024 03:46,7773,82.8,robotics,1,0,0,,United States,25-34,female,Robotics Academy,5
+U013,VID555,25-10-2024 23:53,2210,76.2,computer vision,1,0,0,,United States,25-34,female,Computer Vision Hub,5
+U013,VID726,28-10-2024 11:31,3139,81.8,robotics,1,0,0,,United States,25-34,female,Robotics ,5
+U014,VID911,16-10-2024 22:24,5219,59.9,docker kubernetes,1,1,0,,United States,45-54,male,Docker Kubernetes Hub,4.5
+U014,VID631,22-10-2024 17:42,1629,63.7,distributed systems,1,1,0,,United States,45-54,male,Distributed Systems ,4.4
+U014,VID609,24-10-2024 01:25,3802,86.3,distributed systems,1,0,0,,United States,45-54,male,Distributed Systems Tutorials,5
+U014,VID313,31-10-2024 15:28,6018,94.6,cloud computing,1,0,0,,United States,45-54,male,Cloud Computing Lab,5
+U014,VID901,03-11-2024 18:17,1649,66,docker kubernetes,1,0,0,,United States,45-54,male,Docker Kubernetes Academy,3.7
+U014,VID312,11-11-2024 16:28,1079,49.4,cloud computing,0,0,0,,United States,45-54,male,Cloud Computing Tutorials,2.6
+U014,VID327,16-11-2024 01:03,2572,49.7,cloud computing,0,1,0,,United States,45-54,male,Cloud Computing Tutorials,3.8
+U014,VID626,22-11-2024 22:46,2181,57.4,distributed systems,0,0,0,,United States,45-54,male,Distributed Systems Lab,2.9
+U014,VID905,26-11-2024 23:44,2508,55.8,docker kubernetes,1,0,0,,United States,45-54,male,Docker Kubernetes Tutorials,3.8
+U014,VID632,04-12-2024 05:22,3002,73.4,distributed systems,1,0,0,,United States,45-54,male,Distributed Systems Lab,4.6
+U014,VID893,12-12-2024 17:07,1131,72,docker kubernetes,1,0,0,,United States,45-54,male,Docker Kubernetes Studio,4.1
+U014,VID895,13-12-2024 09:23,3304,62.6,docker kubernetes,0,0,1,Could you cover this in more detail?,United States,45-54,male,Docker Kubernetes Lab,3.8
+U015,VID879,30-06-2024 22:27,3954,73.4,linux bash,1,0,0,,United States,25-34,female,Linux Bash Academy,4.3
+U015,VID450,07-07-2024 03:54,6427,65.2,algorithms,1,1,0,,United States,25-34,female,Algorithms ,4.4
+U015,VID094,11-07-2024 21:22,2235,100,python,0,0,1,Could you cover this in more detail?,United States,25-34,female,Python ,5
+U015,VID447,18-07-2024 21:38,2565,52.8,algorithms,0,0,0,,United States,25-34,female,Algorithms Academy,2.3
+U015,VID446,22-07-2024 01:27,3476,100,algorithms,1,0,0,,United States,25-34,female,Algorithms ,5
+U015,VID445,28-07-2024 08:06,2823,61.3,algorithms,1,0,0,,United States,25-34,female,Algorithms Lab,3.8
+U015,VID442,04-08-2024 12:21,4607,87.7,algorithms,1,0,0,,United States,25-34,female,Algorithms Studio,5
+U015,VID881,13-08-2024 00:44,5568,57.8,linux bash,0,0,0,,United States,25-34,female,Linux Bash ,1.8
+U015,VID443,19-08-2024 07:58,1312,68.2,algorithms,1,0,0,,United States,25-34,female,Algorithms Studio,4.7
+U015,VID647,23-08-2024 06:43,2238,55.5,software engineering,0,0,0,,United States,25-34,female,Software Engineering Academy,2.4
+U015,VID882,26-08-2024 22:08,2868,77.1,linux bash,1,0,0,,United States,25-34,female,Linux Bash Studio,5
+U015,VID877,27-08-2024 21:54,3814,72.6,linux bash,0,0,1,Awesome tutorial!,United States,25-34,female,Linux Bash Tutorials,3.3
+U015,VID116,01-09-2024 10:09,2472,80,python,1,0,0,,United States,25-34,female,Python Hub,4.7
+U016,VID716,06-03-2024 03:41,4223,63.3,robotics,1,0,0,,Brazil,35-44,male,Robotics Tutorials,3.6
+U016,VID714,12-03-2024 12:50,4347,60.9,robotics,1,0,0,,Brazil,35-44,male,Robotics Academy,3.8
+U016,VID729,14-03-2024 19:39,1297,57,robotics,0,0,0,,Brazil,35-44,male,Robotics ,2.6
+U016,VID959,21-03-2024 20:00,1626,78.8,career guidance,1,0,0,,Brazil,35-44,male,Career Guidance ,4.8
+U016,VID712,25-03-2024 12:19,2778,100,robotics,1,0,0,,Brazil,35-44,male,Robotics Studio,5
+U016,VID987,31-03-2024 11:52,6883,76.5,ethics in ai,1,0,0,,Brazil,35-44,male,Ethics In Ai Lab,4.5
+U016,VID726,08-04-2024 15:40,2824,73.6,robotics,1,0,0,,Brazil,35-44,male,Robotics Hub,3.7
+U016,VID947,16-04-2024 20:25,2919,49.6,career guidance,0,0,0,,Brazil,35-44,male,Career Guidance Lab,2.4
+U016,VID725,18-04-2024 12:21,3299,88.1,robotics,1,0,0,,Brazil,35-44,male,Robotics Academy,4.9
+U016,VID1000,26-04-2024 12:20,4245,65.1,ethics in ai,1,0,1,Could you cover this in more detail?,Brazil,35-44,male,Ethics In Ai ,4.8
+U017,VID142,23-09-2024 21:03,4094,81.7,data visualization,1,0,0,,United States,45-54,male,Data Visualization Studio,5
+U017,VID148,01-10-2024 03:47,4107,94.8,data visualization,1,0,0,,United States,45-54,male,Data Visualization ,5
+U017,VID144,04-10-2024 06:48,4768,96.8,data visualization,1,0,0,,United States,45-54,male,Data Visualization Lab,5
+U017,VID242,06-10-2024 08:58,1608,64.7,web development,1,0,0,,United States,45-54,male,Web Development Lab,4.3
+U017,VID611,08-10-2024 21:44,3686,89.1,distributed systems,1,0,0,,United States,45-54,male,Distributed Systems Hub,5
+U017,VID226,14-10-2024 11:46,2795,65.8,web development,0,0,0,,United States,45-54,male,Web Development Hub,3.9
+U017,VID157,22-10-2024 07:59,1952,84.5,data visualization,0,1,0,,United States,45-54,male,Data Visualization Studio,5
+U017,VID154,27-10-2024 02:51,9763,94.9,data visualization,1,0,0,,United States,45-54,male,Data Visualization Hub,5
+U017,VID245,29-10-2024 10:50,1661,85.4,web development,0,0,1,Very practical.,United States,45-54,male,Web Development Lab,5
+U017,VID155,02-11-2024 06:24,4123,79.2,data visualization,0,0,0,,United States,45-54,male,Data Visualization Lab,4.2
+U018,VID200,10-11-2024 14:41,9356,81,sql databases,1,0,0,,Japan,35-44,male,Sql Databases Academy,5
+U018,VID732,12-11-2024 18:49,4508,74.7,robotics,1,1,0,,Japan,35-44,male,Robotics Lab,5
+U018,VID377,13-11-2024 18:40,1324,74.6,cybersecurity,0,0,0,,Japan,35-44,male,Cybersecurity Studio,3.5
+U018,VID193,21-11-2024 23:44,5086,97.2,sql databases,1,0,0,,Japan,35-44,male,Sql Databases Tutorials,5
+U018,VID195,26-11-2024 07:01,8680,92.9,sql databases,0,1,0,,Japan,35-44,male,Sql Databases Academy,5
+U018,VID724,02-12-2024 18:38,1753,49.9,robotics,1,0,0,,Japan,35-44,male,Robotics Academy,3.6
+U018,VID189,09-12-2024 02:07,3892,69.1,sql databases,1,0,0,,Japan,35-44,male,Sql Databases Studio,4.9
+U018,VID188,13-12-2024 11:08,3707,75.3,sql databases,0,0,0,,Japan,35-44,male,Sql Databases Studio,4.7
+U018,VID728,17-12-2024 09:54,4627,76.4,robotics,1,0,0,,Japan,35-44,male,Robotics Hub,4.2
+U018,VID373,24-12-2024 05:55,4667,77.9,cybersecurity,0,0,0,,Japan,35-44,male,Cybersecurity Academy,3.7
+U018,VID363,25-12-2024 20:45,3263,85.3,cybersecurity,1,0,0,,Japan,35-44,male,Cybersecurity Hub,5
+U018,VID711,29-12-2024 05:49,4961,97.2,robotics,1,0,0,,Japan,35-44,male,Robotics Lab,5
+U019,VID745,18-06-2024 16:45,3762,82.9,iot,1,1,1,Could you cover this in more detail?,United Kingdom,25-34,female,Iot Academy,5
+U019,VID754,27-06-2024 01:36,2167,55.1,iot,1,0,0,,United Kingdom,25-34,female,Iot Academy,4.1
+U019,VID407,03-07-2024 08:59,5624,100,blockchain,1,0,0,,United Kingdom,25-34,female,Blockchain ,5
+U019,VID749,05-07-2024 02:12,5428,83.1,iot,1,0,0,,United Kingdom,25-34,female,Iot Tutorials,4.9
+U019,VID746,09-07-2024 05:20,4074,84.5,iot,1,0,0,,United Kingdom,25-34,female,Iot Academy,5
+U019,VID254,15-07-2024 18:22,3340,73.9,frontend,0,1,0,,United Kingdom,25-34,female,Frontend Lab,4
+U019,VID255,18-07-2024 17:38,580,66.7,frontend,1,1,0,,United Kingdom,25-34,female,Frontend Hub,4.2
+U019,VID250,24-07-2024 02:34,748,57.5,frontend,1,0,0,,United Kingdom,25-34,female,Frontend Hub,3.9
+U019,VID403,24-07-2024 21:55,3892,86.2,blockchain,1,1,0,,United Kingdom,25-34,female,Blockchain ,5
+U019,VID405,30-07-2024 00:40,6378,77,blockchain,1,1,0,,United Kingdom,25-34,female,Blockchain Tutorials,5
+U019,VID737,02-08-2024 13:36,3543,59.8,iot,1,0,0,,United Kingdom,25-34,female,Iot Lab,3.9
+U019,VID385,05-08-2024 09:18,3494,77.9,blockchain,1,0,0,,United Kingdom,25-34,female,Blockchain Hub,4.6
+U020,VID738,26-09-2024 22:49,3477,68.5,iot,1,0,0,,United Kingdom,25-34,male,Iot Studio,4.3
+U020,VID747,02-10-2024 10:40,3316,73.3,iot,0,1,0,,United Kingdom,25-34,male,Iot Lab,3.7
+U020,VID734,04-10-2024 08:56,1648,53.3,iot,1,1,0,,United Kingdom,25-34,male,Iot Lab,4.4
+U020,VID433,08-10-2024 04:34,1808,72.3,mobile development,0,0,0,,United Kingdom,25-34,male,Mobile Development Tutorials,3.6
+U020,VID745,12-10-2024 05:09,1238,27.3,iot,1,0,0,,United Kingdom,25-34,male,Iot Hub,2.5
+U020,VID419,17-10-2024 13:45,8790,96.7,mobile development,1,0,0,,United Kingdom,25-34,male,Mobile Development Lab,5
+U020,VID099,26-10-2024 05:53,2302,90.2,python,0,0,0,,United Kingdom,25-34,male,Python ,4.2
+U020,VID426,29-10-2024 02:03,2437,85.8,mobile development,1,0,0,,United Kingdom,25-34,male,Mobile Development ,4.8
+U020,VID080,03-11-2024 11:13,10043,99.6,python,0,0,0,,United Kingdom,25-34,male,Python Hub,4.6
+U021,VID154,26-05-2024 14:45,9855,95.8,data visualization,1,1,0,,United States,35-44,male,Data Visualization ,5
+U021,VID356,30-05-2024 11:37,4342,50.1,cybersecurity,1,0,1,Great explanation!,United States,35-44,male,Cybersecurity Studio,3
+U021,VID159,03-06-2024 08:36,8224,73.2,data visualization,1,0,0,,United States,35-44,male,Data Visualization Tutorials,4.1
+U021,VID147,08-06-2024 07:34,4670,100,data visualization,1,0,1,"Thanks, cleared my doubt.",United States,35-44,male,Data Visualization ,5
+U021,VID380,12-06-2024 03:11,3445,61.7,cybersecurity,0,1,0,,United States,35-44,male,Cybersecurity ,3.2
+U021,VID163,16-06-2024 15:58,2383,79.7,data visualization,1,1,0,,United States,35-44,male,Data Visualization Studio,4.7
+U021,VID364,19-06-2024 04:15,1009,76.5,cybersecurity,1,1,0,,United States,35-44,male,Cybersecurity Tutorials,4.4
+U021,VID926,27-06-2024 09:44,1651,69.6,interview prep,0,0,0,,United States,35-44,male,Interview Prep Lab,3.6
+U021,VID937,02-07-2024 07:03,1456,93.1,interview prep,0,0,0,,United States,35-44,male,Interview Prep Tutorials,4.5
+U021,VID378,08-07-2024 14:42,1934,72.6,cybersecurity,1,0,0,,United States,35-44,male,Cybersecurity Academy,4.2
+U022,VID874,10-08-2024 01:30,2577,76.6,linux bash,1,0,0,,India,35-44,male,Linux Bash Hub,4.6
+U022,VID587,13-08-2024 19:08,4034,100,big data,1,1,0,,India,35-44,male,Big Data Hub,5
+U022,VID590,18-08-2024 15:44,5012,76,big data,1,0,0,,India,35-44,male,Big Data Academy,4.7
+U022,VID397,18-08-2024 16:22,3533,57.9,blockchain,0,0,0,,India,35-44,male,Blockchain Studio,2.9
+U022,VID591,19-08-2024 04:17,4912,100,big data,0,1,0,,India,35-44,male,Big Data Academy,5
+U022,VID667,27-08-2024 01:08,9398,78.5,testing qa,0,0,0,,India,35-44,male,Testing Qa Lab,4.4
+U022,VID576,01-09-2024 02:00,4773,100,big data,1,0,0,,India,35-44,male,Big Data Lab,5
+U022,VID885,07-09-2024 08:32,1670,67.3,linux bash,1,0,0,,India,35-44,male,Linux Bash Hub,4.3
+U022,VID887,08-09-2024 12:25,1352,85.1,linux bash,1,0,1,Very practical.,India,35-44,male,Linux Bash Lab,5
+U022,VID882,15-09-2024 06:01,2705,72.7,linux bash,1,0,0,,India,35-44,male,Linux Bash Hub,4.1
+U022,VID507,17-09-2024 09:02,944,48.8,nlp,0,0,0,,India,35-44,male,Nlp Academy,1.9
+U022,VID604,20-09-2024 14:44,4791,57.9,big data,0,0,0,,India,35-44,male,Big Data Academy,2.8
+U022,VID580,28-09-2024 21:13,4641,89.2,big data,0,0,0,,India,35-44,male,Big Data ,4.3
+U023,VID671,09-08-2024 12:41,2706,58.5,testing qa,1,0,0,,United Kingdom,18-24,female,Testing Qa ,2.8
+U023,VID133,14-08-2024 22:38,3664,70.6,statistics,0,0,0,,United Kingdom,18-24,female,Statistics Academy,3.1
+U023,VID664,18-08-2024 03:41,3577,94.4,testing qa,0,1,0,,United Kingdom,18-24,female,Testing Qa Hub,4.6
+U023,VID131,19-08-2024 23:35,7541,84.5,statistics,0,0,0,,United Kingdom,18-24,female,Statistics Academy,3.5
+U023,VID635,25-08-2024 00:22,2623,55.2,software engineering,0,0,0,,United Kingdom,18-24,female,Software Engineering Academy,2.1
+U023,VID653,27-08-2024 09:21,4337,88.4,software engineering,0,0,1,Helpful examples.,United Kingdom,18-24,female,Software Engineering Studio,4.7
+U023,VID661,27-08-2024 23:48,5728,82.7,testing qa,0,1,0,,United Kingdom,18-24,female,Testing Qa Academy,5
+U023,VID644,29-08-2024 22:21,5415,77.2,software engineering,1,1,0,,United Kingdom,18-24,female,Software Engineering Lab,5
+U023,VID636,30-08-2024 12:59,600,61.4,software engineering,0,0,0,,United Kingdom,18-24,female,Software Engineering Hub,3.5
+U023,VID663,03-09-2024 18:33,2633,95.7,testing qa,0,0,0,,United Kingdom,18-24,female,Testing Qa Studio,4.8
+U023,VID662,05-09-2024 05:31,5553,90,testing qa,1,0,0,,United Kingdom,18-24,female,Testing Qa ,5
+U024,VID307,29-12-2024 01:48,2281,76.7,cloud computing,1,0,0,,United States,35-44,male,Cloud Computing Tutorials,4.9
+U024,VID546,05-01-2025 04:21,4542,72.9,computer vision,1,0,0,,United States,35-44,male,Computer Vision Hub,4.3
+U024,VID538,09-01-2025 12:08,4707,89.4,computer vision,1,0,0,,United States,35-44,male,Computer Vision Lab,5
+U024,VID554,15-01-2025 12:57,1196,71.2,computer vision,1,0,0,,United States,35-44,male,Computer Vision Hub,3.9
+U024,VID314,15-01-2025 18:51,7828,82.6,cloud computing,0,0,0,,United States,35-44,male,Cloud Computing ,4.4
+U024,VID319,17-01-2025 01:25,3472,91.9,cloud computing,1,0,0,,United States,35-44,male,Cloud Computing Lab,5
+U024,VID558,25-01-2025 08:32,1263,78.4,computer vision,0,0,0,,United States,35-44,male,Computer Vision Lab,4.9
+U024,VID313,02-02-2025 17:57,4109,64.6,cloud computing,0,0,0,,United States,35-44,male,Cloud Computing Tutorials,3
+U024,VID653,08-02-2025 20:28,2492,50.8,software engineering,0,0,0,,United States,35-44,male,Software Engineering Hub,2.6
+U024,VID560,15-02-2025 06:28,4038,66,computer vision,0,0,0,,United States,35-44,male,Computer Vision Tutorials,3.1
+U024,VID553,22-02-2025 16:29,6408,74.9,computer vision,0,0,0,,United States,35-44,male,Computer Vision Tutorials,3.9
+U025,VID713,15-10-2024 09:38,4756,85.8,robotics,0,0,0,,Spain,18-24,male,Robotics Hub,4.8
+U025,VID724,21-10-2024 06:49,2582,73.5,robotics,1,0,0,,Spain,18-24,male,Robotics Academy,4.5
+U025,VID730,23-10-2024 00:38,6290,58.7,robotics,0,0,0,,Spain,18-24,male,Robotics Academy,2.9
+U025,VID638,31-10-2024 07:49,2776,85.8,software engineering,1,0,1,Awesome tutorial!,Spain,18-24,male,Software Engineering ,4.8
+U025,VID725,09-11-2024 00:16,2411,64.4,robotics,1,0,0,,Spain,18-24,male,Robotics Tutorials,5
+U025,VID478,15-11-2024 21:54,4966,91.2,system design,1,1,0,,Spain,18-24,male,System Design Studio,5
+U025,VID472,18-11-2024 20:37,1408,73.8,system design,0,0,0,,Spain,18-24,male,System Design Tutorials,3.4
+U025,VID636,20-11-2024 14:51,730,74.7,software engineering,0,0,0,,Spain,18-24,male,Software Engineering Tutorials,4
+U025,VID476,22-11-2024 15:39,1966,70,system design,0,0,0,,Spain,18-24,male,System Design Tutorials,3.1
+U025,VID466,24-11-2024 10:08,4606,98.2,system design,1,0,0,,Spain,18-24,male,System Design ,5
+U026,VID854,21-08-2024 10:14,1577,71.6,product management,1,0,0,,United States,55+,male,Product Management Academy,3.9
+U026,VID897,25-08-2024 20:14,5661,69.7,docker kubernetes,1,0,0,,United States,55+,male,Docker Kubernetes ,4.3
+U026,VID851,26-08-2024 14:52,1923,85.1,product management,1,0,0,,United States,55+,male,Product Management ,5
+U026,VID856,30-08-2024 23:50,1281,59.4,product management,0,0,0,,United States,55+,male,Product Management ,3.1
+U026,VID382,07-09-2024 07:37,1528,77.5,blockchain,1,1,0,,United States,55+,male,Blockchain Academy,4.6
+U026,VID914,12-09-2024 17:00,4329,84.8,docker kubernetes,1,0,0,,United States,55+,male,Docker Kubernetes Academy,4.7
+U026,VID860,19-09-2024 04:30,1636,69.9,product management,1,0,0,,United States,55+,male,Product Management Tutorials,5
+U026,VID084,20-09-2024 14:30,830,77.9,python,0,0,0,,United States,55+,male,Python ,4.4
+U026,VID089,26-09-2024 14:06,3634,70.2,python,1,0,0,,United States,55+,male,Python Studio,4.2
+U026,VID915,02-10-2024 22:41,3596,69,docker kubernetes,1,0,0,,United States,55+,male,Docker Kubernetes Academy,4.2
+U026,VID855,07-10-2024 16:54,1126,80.6,product management,0,1,0,,United States,55+,male,Product Management Hub,4.3
+U026,VID918,11-10-2024 08:06,1927,100,docker kubernetes,1,0,0,,United States,55+,male,Docker Kubernetes Hub,5
+U026,VID038,13-10-2024 17:40,5660,90.8,machine learning,0,0,0,,United States,55+,male,Machine Learning Hub,4.4
+U027,VID625,29-05-2024 14:20,4006,92.2,distributed systems,1,0,0,,United Kingdom,25-34,male,Distributed Systems Lab,4.9
+U027,VID737,01-06-2024 01:57,3703,62.5,iot,0,0,0,,United Kingdom,25-34,male,Iot Tutorials,3.7
+U027,VID733,07-06-2024 13:42,2287,51.6,iot,1,0,0,,United Kingdom,25-34,male,Iot Hub,3.2
+U027,VID857,08-06-2024 08:28,1118,94.8,product management,1,1,0,,United Kingdom,25-34,male,Product Management Tutorials,5
+U027,VID411,14-06-2024 09:43,847,84.7,mobile development,1,0,0,,United Kingdom,25-34,male,Mobile Development Hub,4.9
+U027,VID614,16-06-2024 20:52,1398,68.2,distributed systems,1,1,0,,United Kingdom,25-34,male,Distributed Systems Studio,4.8
+U027,VID612,24-06-2024 05:53,3781,42.1,distributed systems,0,0,0,,United Kingdom,25-34,male,Distributed Systems Tutorials,1.9
+U027,VID409,27-06-2024 17:33,1239,79.3,mobile development,1,1,1,Helpful examples.,United Kingdom,25-34,male,Mobile Development Hub,5
+U027,VID622,30-06-2024 08:08,3724,49.8,distributed systems,1,0,0,,United Kingdom,25-34,male,Distributed Systems Academy,3.6
+U027,VID734,02-07-2024 17:50,1601,51.8,iot,1,0,0,,United Kingdom,25-34,male,Iot Tutorials,3.5
+U027,VID419,03-07-2024 23:27,7262,79.9,mobile development,0,0,0,,United Kingdom,25-34,male,Mobile Development Lab,3.6
+U028,VID628,23-07-2024 00:10,2139,71.7,distributed systems,1,0,0,,United States,35-44,male,Distributed Systems Academy,4.7
+U028,VID609,25-07-2024 11:45,4154,94.3,distributed systems,1,0,0,,United States,35-44,male,Distributed Systems Academy,5
+U028,VID615,28-07-2024 12:13,3110,75.3,distributed systems,1,0,0,,United States,35-44,male,Distributed Systems ,4.5
+U028,VID176,01-08-2024 18:25,2076,100,sql databases,1,0,0,,United States,35-44,male,Sql Databases Lab,5
+U028,VID611,02-08-2024 10:14,2387,57.7,distributed systems,1,0,0,,United States,35-44,male,Distributed Systems Academy,3.2
+U028,VID169,09-08-2024 19:24,6317,89.3,sql databases,1,0,0,,United States,35-44,male,Sql Databases Academy,5
+U028,VID618,14-08-2024 02:55,438,71.2,distributed systems,1,0,0,,United States,35-44,male,Distributed Systems Hub,3.9
+U028,VID191,18-08-2024 22:34,4023,93.7,sql databases,0,0,0,,United States,35-44,male,Sql Databases Hub,4.5
+U028,VID958,26-08-2024 10:43,2517,54.6,career guidance,0,1,1,Helpful examples.,United States,35-44,male,Career Guidance Tutorials,4.2
+U028,VID960,03-09-2024 23:44,3145,63.2,career guidance,1,0,0,,United States,35-44,male,Career Guidance Tutorials,5
+U028,VID170,08-09-2024 16:54,3921,96,sql databases,1,1,0,,United States,35-44,male,Sql Databases Tutorials,5
+U028,VID962,16-09-2024 03:43,1955,59.2,career guidance,0,0,1,Great explanation!,United States,35-44,male,Career Guidance Hub,3.6
+U029,VID120,10-11-2024 01:11,1057,44.5,statistics,1,0,0,,India,35-44,female,Statistics Tutorials,2.6
+U029,VID123,15-11-2024 10:11,2394,93.1,statistics,1,1,0,,India,35-44,female,Statistics Academy,5
+U029,VID801,17-11-2024 02:35,7984,100,game development,0,1,0,,India,35-44,female,Game Development Hub,5
+U029,VID721,19-11-2024 04:07,2046,78.7,robotics,1,1,0,,India,35-44,female,Robotics Tutorials,4.3
+U029,VID136,25-11-2024 10:00,3127,50.6,statistics,1,0,0,,India,35-44,female,Statistics Academy,3.5
+U029,VID797,01-12-2024 12:53,1742,83.8,game development,1,0,1,Could you cover this in more detail?,India,35-44,female,Game Development Tutorials,5
+U029,VID727,03-12-2024 04:37,8171,76.3,robotics,0,0,0,,India,35-44,female,Robotics Studio,4
+U029,VID783,05-12-2024 18:39,5770,84.2,game development,0,0,0,,India,35-44,female,Game Development Tutorials,4.6
+U029,VID790,11-12-2024 07:36,6117,87.3,game development,1,1,0,,India,35-44,female,Game Development Studio,5
+U029,VID798,18-12-2024 00:28,1841,79.3,game development,1,0,0,,India,35-44,female,Game Development Tutorials,4.1
+U029,VID802,20-12-2024 11:03,2219,83.8,game development,1,0,0,,India,35-44,female,Game Development ,4.6
+U030,VID935,24-05-2024 06:58,5051,83.6,interview prep,0,1,0,,Japan,18-24,female,Interview Prep ,4.3
+U030,VID199,02-06-2024 04:15,3489,84.4,sql databases,1,0,0,,Japan,18-24,female,Sql Databases Lab,5
+U030,VID929,04-06-2024 19:11,4635,88.9,interview prep,1,1,0,,Japan,18-24,female,Interview Prep ,5
+U030,VID117,06-06-2024 16:46,864,53.2,statistics,1,0,0,,Japan,18-24,female,Statistics ,3.8
+U030,VID132,12-06-2024 20:40,1767,67.5,statistics,1,1,1,Great explanation!,Japan,18-24,female,Statistics Tutorials,4.3
+U030,VID939,18-06-2024 22:44,681,65.8,interview prep,1,0,0,,Japan,18-24,female,Interview Prep Hub,4.3
+U030,VID121,23-06-2024 00:08,3832,50.7,statistics,0,0,0,,Japan,18-24,female,Statistics Hub,3
+U030,VID931,01-07-2024 21:40,3716,72.3,interview prep,1,1,0,,Japan,18-24,female,Interview Prep Studio,5
+U030,VID179,07-07-2024 00:49,11163,100,sql databases,1,0,1,Could you cover this in more detail?,Japan,18-24,female,Sql Databases Hub,5
+U030,VID927,13-07-2024 00:49,1491,86.6,interview prep,1,1,0,,Japan,18-24,female,Interview Prep Academy,5
+U031,VID857,22-01-2024 20:33,728,61.7,product management,1,0,0,,United States,18-24,male,Product Management Lab,4.1
+U031,VID378,23-01-2024 22:21,2033,76.3,cybersecurity,0,0,0,,United States,18-24,male,Cybersecurity ,3.5
+U031,VID356,30-01-2024 10:44,7125,82.2,cybersecurity,1,1,0,,United States,18-24,male,Cybersecurity Lab,5
+U031,VID844,07-02-2024 10:05,847,73.7,product management,1,1,0,,United States,18-24,male,Product Management Academy,4.6
+U031,VID397,15-02-2024 07:23,3911,64.1,blockchain,0,0,0,,United States,18-24,male,Blockchain ,3.4
+U031,VID852,17-02-2024 21:29,4189,89.3,product management,1,1,0,,United States,18-24,male,Product Management Studio,5
+U031,VID856,26-02-2024 12:14,1529,70.9,product management,1,1,0,,United States,18-24,male,Product Management Academy,4.7
+U031,VID394,03-03-2024 21:32,4023,79.8,blockchain,1,0,0,,United States,18-24,male,Blockchain Academy,4.3
+U031,VID862,11-03-2024 11:26,2690,45.4,product management,0,0,0,,United States,18-24,male,Product Management Lab,2.2
+U031,VID406,17-03-2024 18:00,2704,70.8,blockchain,1,1,0,,United States,18-24,male,Blockchain Tutorials,5
+U031,VID845,19-03-2024 22:50,2552,58,product management,0,0,0,,United States,18-24,male,Product Management Lab,3.5
+U031,VID431,26-03-2024 16:12,3519,81.6,mobile development,0,0,0,,United States,18-24,male,Mobile Development Lab,3.9
+U031,VID381,02-04-2024 12:50,5841,89.2,blockchain,1,0,0,,United States,18-24,male,Blockchain Hub,5
+U032,VID681,25-10-2024 15:10,5452,68.1,testing qa,0,1,0,,United States,45-54,male,Testing Qa Academy,3.9
+U032,VID910,29-10-2024 12:59,734,56.7,docker kubernetes,0,0,0,,United States,45-54,male,Docker Kubernetes Lab,3.2
+U032,VID677,06-11-2024 00:27,5639,100,testing qa,1,0,0,,United States,45-54,male,Testing Qa Academy,5
+U032,VID359,14-11-2024 10:34,902,75.2,cybersecurity,0,1,0,,United States,45-54,male,Cybersecurity Hub,4.2
+U032,VID378,15-11-2024 19:24,2539,95.3,cybersecurity,1,0,0,,United States,45-54,male,Cybersecurity Academy,5
+U032,VID899,18-11-2024 15:34,1464,87.2,docker kubernetes,0,1,0,,United States,45-54,male,Docker Kubernetes Lab,5
+U032,VID673,25-11-2024 18:03,2750,97.3,testing qa,1,0,0,,United States,45-54,male,Testing Qa Academy,5
+U032,VID914,30-11-2024 17:36,2608,51.1,docker kubernetes,0,0,0,,United States,45-54,male,Docker Kubernetes ,3
+U032,VID679,03-12-2024 23:39,2615,68.8,testing qa,0,1,0,,United States,45-54,male,Testing Qa Hub,3.8
+U032,VID366,06-12-2024 15:14,5287,79.6,cybersecurity,1,0,0,,United States,45-54,male,Cybersecurity Tutorials,4.5
+U032,VID355,11-12-2024 02:39,3706,70.1,cybersecurity,1,0,0,,United States,45-54,male,Cybersecurity Academy,3.8
+U032,VID903,17-12-2024 15:53,8532,84.3,docker kubernetes,0,1,0,,United States,45-54,male,Docker Kubernetes Lab,5
+U033,VID296,30-07-2024 02:39,5884,83.4,backend,0,1,1,Helpful examples.,Spain,35-44,male,Backend Hub,4.4
+U033,VID149,05-08-2024 14:12,5686,100,data visualization,1,0,0,,Spain,35-44,male,Data Visualization Lab,4.9
+U033,VID155,07-08-2024 14:37,4264,81.9,data visualization,1,1,0,,Spain,35-44,male,Data Visualization Lab,5
+U033,VID287,15-08-2024 10:10,7804,93.1,backend,1,0,0,,Spain,35-44,male,Backend Academy,5
+U033,VID156,24-08-2024 08:59,1198,73.9,data visualization,1,0,0,,Spain,35-44,male,Data Visualization Lab,4.5
+U033,VID278,01-09-2024 13:38,1366,40.1,backend,1,1,0,,Spain,35-44,male,Backend Academy,3.1
+U033,VID298,02-09-2024 18:25,1433,86.1,backend,0,0,0,,Spain,35-44,male,Backend Tutorials,4.5
+U033,VID144,03-09-2024 10:45,3719,75.5,data visualization,1,0,0,,Spain,35-44,male,Data Visualization ,4.2
+U033,VID281,03-09-2024 21:15,6371,100,backend,1,1,0,,Spain,35-44,male,Backend Lab,5
+U033,VID137,07-09-2024 01:11,5891,100,statistics,0,0,0,,Spain,35-44,male,Statistics Lab,4.2
+U033,VID274,12-09-2024 23:50,3833,68.6,backend,1,0,1,Awesome tutorial!,Spain,35-44,male,Backend Lab,4.6
+U034,VID736,23-01-2024 15:19,1053,69.6,iot,0,0,0,,France,35-44,male,Iot Studio,3.2
+U034,VID164,28-01-2024 22:08,2762,71.2,data visualization,1,0,0,,France,35-44,male,Data Visualization Studio,4.7
+U034,VID526,02-02-2024 07:38,3176,79.5,nlp,1,0,0,,France,35-44,male,Nlp Hub,4.9
+U034,VID512,04-02-2024 21:55,1660,86.7,nlp,1,0,1,Could you cover this in more detail?,France,35-44,male,Nlp ,5
+U034,VID742,06-02-2024 09:35,7621,68.9,iot,1,0,0,,France,35-44,male,Iot ,4.2
+U034,VID492,14-02-2024 08:04,1560,57.1,nlp,0,0,0,,France,35-44,male,Nlp Studio,3.3
+U034,VID748,21-02-2024 02:18,1473,71.7,iot,0,0,1,Helpful examples.,France,35-44,male,Iot Hub,3.4
+U034,VID160,24-02-2024 16:44,3660,94.7,data visualization,1,0,0,,France,35-44,male,Data Visualization Studio,5
+U034,VID754,28-02-2024 02:08,3933,100,iot,0,1,0,,France,35-44,male,Iot Tutorials,5
+U034,VID753,01-03-2024 00:30,1772,98.1,iot,1,0,0,,France,35-44,male,Iot Hub,5
+U035,VID282,20-04-2024 00:38,3802,63,backend,1,0,0,,France,25-34,male,Backend ,3.3
+U035,VID300,25-04-2024 18:47,3959,81.4,cloud computing,1,0,0,,France,25-34,male,Cloud Computing ,4.6
+U035,VID310,28-04-2024 08:58,2433,89.9,cloud computing,0,1,0,,France,25-34,male,Cloud Computing Studio,4.7
+U035,VID303,01-05-2024 15:41,3978,76.7,cloud computing,1,0,0,,France,25-34,male,Cloud Computing Tutorials,4
+U035,VID316,04-05-2024 12:16,4943,83,cloud computing,1,0,0,,France,25-34,male,Cloud Computing Studio,5
+U035,VID094,08-05-2024 23:42,1571,70.3,python,1,0,1,Very practical.,France,25-34,male,Python Academy,4.7
+U035,VID306,10-05-2024 14:52,2361,62.3,cloud computing,0,1,0,,France,25-34,male,Cloud Computing Academy,3.7
+U035,VID319,12-05-2024 02:45,2751,72.8,cloud computing,0,0,0,,France,25-34,male,Cloud Computing Tutorials,2.7
+U035,VID279,15-05-2024 06:15,4622,80.1,backend,1,0,0,,France,25-34,male,Backend Lab,4.6
+U035,VID273,21-05-2024 22:37,3164,68.1,backend,1,0,0,,France,25-34,male,Backend Lab,4.3
+U036,VID180,25-04-2024 23:29,3592,77,sql databases,1,0,0,,United Kingdom,35-44,female,Sql Databases Academy,4.9
+U036,VID178,29-04-2024 22:09,3680,100,sql databases,0,0,0,,United Kingdom,35-44,female,Sql Databases Academy,5
+U036,VID176,02-05-2024 08:10,1652,79.6,sql databases,1,0,0,,United Kingdom,35-44,female,Sql Databases Lab,5
+U036,VID935,06-05-2024 19:31,4713,78,interview prep,1,0,0,,United Kingdom,35-44,female,Interview Prep Hub,4.9
+U036,VID389,13-05-2024 13:14,4280,63.7,blockchain,0,1,0,,United Kingdom,35-44,female,Blockchain Lab,3.9
+U036,VID928,15-05-2024 08:38,2897,77.2,interview prep,1,1,0,,United Kingdom,35-44,female,Interview Prep Studio,5
+U036,VID185,21-05-2024 00:03,4942,80.4,sql databases,1,1,0,,United Kingdom,35-44,female,Sql Databases Hub,4.8
+U036,VID200,23-05-2024 23:01,6029,52.2,sql databases,0,0,0,,United Kingdom,35-44,female,Sql Databases Studio,2.5
+U036,VID943,25-05-2024 17:05,2787,64.9,interview prep,0,0,0,,United Kingdom,35-44,female,Interview Prep Academy,3
+U036,VID386,27-05-2024 13:40,1577,65.2,blockchain,0,1,0,,United Kingdom,35-44,female,Blockchain Hub,3.8
+U036,VID388,29-05-2024 04:49,1450,56.1,blockchain,0,1,0,,United Kingdom,35-44,female,Blockchain Studio,3.2
+U037,VID758,25-01-2024 00:52,4286,85.5,embedded systems,0,0,0,,Japan,35-44,male,Embedded Systems Studio,4.6
+U037,VID294,01-02-2024 14:24,514,49.8,backend,0,0,1,Helpful examples.,Japan,35-44,male,Backend Hub,3.4
+U037,VID850,05-02-2024 19:50,4875,75.5,product management,0,0,0,,Japan,35-44,male,Product Management Tutorials,3.6
+U037,VID845,13-02-2024 20:11,2644,60.1,product management,0,0,0,,Japan,35-44,male,Product Management Lab,3.2
+U037,VID772,20-02-2024 16:37,4265,100,embedded systems,1,0,0,,Japan,35-44,male,Embedded Systems ,5
+U037,VID865,26-02-2024 20:34,3763,97.9,product management,1,1,0,,Japan,35-44,male,Product Management Studio,5
+U037,VID298,04-03-2024 19:56,1167,70.1,backend,1,1,0,,Japan,35-44,male,Backend Lab,4.6
+U037,VID770,07-03-2024 03:38,10272,100,embedded systems,1,0,1,Could you cover this in more detail?,Japan,35-44,male,Embedded Systems ,5
+U037,VID284,10-03-2024 19:17,5459,46.4,backend,0,0,0,,Japan,35-44,male,Backend Lab,2.5
+U037,VID775,14-03-2024 03:02,1628,69.3,embedded systems,0,0,0,,Japan,35-44,male,Embedded Systems Academy,3
+U037,VID275,22-03-2024 01:05,1723,74.9,backend,1,0,0,,Japan,35-44,male,Backend ,4.7
+U037,VID846,22-03-2024 21:36,3143,54.1,product management,0,0,0,,Japan,35-44,male,Product Management Lab,2.5
+U038,VID389,13-12-2024 06:48,5718,85.1,blockchain,1,0,0,,United Kingdom,25-34,male,Blockchain Studio,5
+U038,VID471,14-12-2024 04:31,2610,62.7,system design,1,1,0,,United Kingdom,25-34,male,System Design ,4
+U038,VID165,21-12-2024 07:48,2473,70.6,data visualization,1,0,0,,United Kingdom,25-34,male,Data Visualization Academy,4.2
+U038,VID397,21-12-2024 17:47,6102,100,blockchain,0,0,0,,United Kingdom,25-34,male,Blockchain Hub,5
+U038,VID405,29-12-2024 09:03,7165,86.5,blockchain,1,0,0,,United Kingdom,25-34,male,Blockchain Studio,5
+U038,VID470,31-12-2024 01:37,3203,60.5,system design,1,1,0,,United Kingdom,25-34,male,System Design Academy,3.8
+U038,VID401,07-01-2025 13:46,4212,65.5,blockchain,0,0,0,,United Kingdom,25-34,male,Blockchain Academy,3
+U038,VID481,09-01-2025 19:42,5242,61,system design,1,0,0,,United Kingdom,25-34,male,System Design ,3.6
+U038,VID398,12-01-2025 06:16,4566,66.1,blockchain,0,0,0,,United Kingdom,25-34,male,Blockchain Lab,3.6
+U038,VID013,20-01-2025 00:14,2850,71.3,data science,1,0,0,,United Kingdom,25-34,male,Data Science Hub,4.4
+U038,VID399,20-01-2025 23:10,1589,88.7,blockchain,1,0,0,,United Kingdom,25-34,male,Blockchain Studio,5
+U038,VID064,28-01-2025 23:36,3534,100,machine learning,1,0,0,,United Kingdom,25-34,male,Machine Learning Studio,5
+U038,VID149,03-02-2025 00:00,5686,100,data visualization,1,1,0,,United Kingdom,25-34,male,Data Visualization Lab,5
+U038,VID142,03-02-2025 21:24,3413,68.1,data visualization,0,1,0,,United Kingdom,25-34,male,Data Visualization Hub,4
+U039,VID829,11-05-2024 19:11,8054,85.9,ui/ux design,1,0,0,,France,25-34,female,Ui/ux Design ,4.3
+U039,VID057,17-05-2024 22:34,2830,78.2,machine learning,0,0,0,,France,25-34,female,Machine Learning Studio,3.9
+U039,VID046,21-05-2024 18:08,462,63.8,machine learning,1,0,0,,France,25-34,female,Machine Learning Hub,4.1
+U039,VID193,30-05-2024 11:44,4919,94,sql databases,1,0,0,,France,25-34,female,Sql Databases ,5
+U039,VID812,03-06-2024 05:39,1180,68,ui/ux design,0,0,0,,France,25-34,female,Ui/ux Design ,3.4
+U039,VID811,10-06-2024 03:25,2869,54.7,ui/ux design,1,0,1,Helpful examples.,France,25-34,female,Ui/ux Design Studio,4.2
+U039,VID184,16-06-2024 17:44,3003,74.1,sql databases,1,0,0,,France,25-34,female,Sql Databases Lab,4.8
+U039,VID816,20-06-2024 11:24,3709,61.8,ui/ux design,0,1,0,,France,25-34,female,Ui/ux Design Tutorials,3.7
+U039,VID064,23-06-2024 05:24,3198,90.5,machine learning,1,1,0,,France,25-34,female,Machine Learning Studio,5
+U039,VID070,23-06-2024 15:21,1767,80.3,machine learning,0,0,0,,France,25-34,female,Machine Learning Academy,3.8
+U039,VID038,29-06-2024 18:48,4650,74.6,machine learning,0,1,0,,France,25-34,female,Machine Learning Academy,3.9
+U039,VID819,06-07-2024 10:25,4497,72.3,ui/ux design,0,0,0,,France,25-34,female,Ui/ux Design ,3.1
+U040,VID563,14-03-2024 17:12,4214,75.6,computer vision,0,0,0,,Brazil,25-34,male,Computer Vision Tutorials,4.2
+U040,VID546,22-03-2024 23:29,4748,76.2,computer vision,1,0,0,,Brazil,25-34,male,Computer Vision Studio,4.1
+U040,VID704,29-03-2024 02:40,2335,64.7,mathematics,1,0,0,,Brazil,25-34,male,Mathematics Academy,4.1
+U040,VID552,04-04-2024 22:28,4350,84.3,computer vision,1,0,0,,Brazil,25-34,male,Computer Vision Academy,5
+U040,VID561,13-04-2024 14:47,5326,80.8,computer vision,1,0,0,,Brazil,25-34,male,Computer Vision Studio,4.9
+U040,VID539,15-04-2024 16:44,1672,80.6,computer vision,1,0,0,,Brazil,25-34,male,Computer Vision Hub,4.4
+U040,VID089,20-04-2024 22:29,3023,58.4,python,0,1,0,,Brazil,25-34,male,Python ,3.6
+U040,VID551,29-04-2024 00:41,5310,98.8,computer vision,0,0,0,,Brazil,25-34,male,Computer Vision Studio,4.7
+U040,VID694,30-04-2024 21:59,1916,70.4,mathematics,1,0,0,,Brazil,25-34,male,Mathematics Hub,4
+U040,VID696,07-05-2024 04:06,1473,100,mathematics,1,0,0,,Brazil,25-34,male,Mathematics ,4.8
+U041,VID367,04-03-2024 03:44,2200,100,cybersecurity,1,0,1,Helpful examples.,Brazil,35-44,female,Cybersecurity Tutorials,5
+U041,VID522,05-03-2024 17:20,5043,100,nlp,1,0,0,,Brazil,35-44,female,Nlp Lab,5
+U041,VID497,07-03-2024 07:31,4758,78.5,nlp,1,1,0,,Brazil,35-44,female,Nlp ,5
+U041,VID505,11-03-2024 19:45,3940,79.8,nlp,1,1,0,,Brazil,35-44,female,Nlp Tutorials,4.6
+U041,VID673,13-03-2024 18:05,2773,98.1,testing qa,1,1,1,Awesome tutorial!,Brazil,35-44,female,Testing Qa Lab,5
+U041,VID370,17-03-2024 20:52,5630,52.2,cybersecurity,1,0,0,,Brazil,35-44,female,Cybersecurity Academy,3
+U041,VID675,21-03-2024 16:16,2452,49.9,testing qa,0,0,0,,Brazil,35-44,female,Testing Qa Academy,2.8
+U041,VID373,24-03-2024 13:16,5992,100,cybersecurity,1,0,0,,Brazil,35-44,female,Cybersecurity Academy,5
+U041,VID502,28-03-2024 02:06,11332,97.2,nlp,0,0,0,,Brazil,35-44,female,Nlp ,5
+U041,VID671,29-03-2024 06:35,3511,75.9,testing qa,0,0,0,,Brazil,35-44,female,Testing Qa Hub,3.7
+U041,VID369,02-04-2024 03:08,9314,79,cybersecurity,1,0,0,,Brazil,35-44,female,Cybersecurity Lab,4.7
+U041,VID659,10-04-2024 05:39,1396,46.4,testing qa,0,0,0,,Brazil,35-44,female,Testing Qa Academy,2.8
+U042,VID124,02-01-2024 17:58,4409,64.3,statistics,0,0,0,,Brazil,18-24,female,Statistics Studio,2.7
+U042,VID718,07-01-2024 16:30,11828,100,robotics,1,0,0,,Brazil,18-24,female,Robotics Lab,5
+U042,VID727,11-01-2024 09:31,9692,90.5,robotics,0,1,0,,Brazil,18-24,female,Robotics Lab,5
+U042,VID017,15-01-2024 17:46,1830,54.4,data science,1,0,0,,Brazil,18-24,female,Data Science Hub,3.9
+U042,VID122,18-01-2024 04:38,4558,73.4,statistics,1,0,0,,Brazil,18-24,female,Statistics Tutorials,4.6
+U042,VID137,23-01-2024 10:50,4948,84,statistics,1,1,0,,Brazil,18-24,female,Statistics Hub,5
+U042,VID130,28-01-2024 10:08,1709,92.9,statistics,1,0,0,,Brazil,18-24,female,Statistics Academy,5
+U042,VID018,01-02-2024 15:46,1429,98.3,data science,1,0,0,,Brazil,18-24,female,Data Science Studio,5
+U042,VID726,04-02-2024 13:36,3722,97,robotics,0,1,0,,Brazil,18-24,female,Robotics Studio,5
+U042,VID716,12-02-2024 05:58,4730,70.9,robotics,0,0,0,,Brazil,18-24,female,Robotics Academy,4.1
+U042,VID715,16-02-2024 02:58,4459,85.6,robotics,1,0,0,,Brazil,18-24,female,Robotics Studio,4.8
+U042,VID016,19-02-2024 13:27,5548,94.6,data science,1,0,0,,Brazil,18-24,female,Data Science Hub,5
+U043,VID278,24-06-2024 20:07,2885,84.7,backend,1,1,0,,Brazil,55+,male,Backend ,5
+U043,VID264,01-07-2024 15:09,4204,83.2,frontend,1,0,0,,Brazil,55+,male,Frontend Hub,4.9
+U043,VID280,05-07-2024 06:55,5598,90.2,backend,1,0,0,,Brazil,55+,male,Backend ,5
+U043,VID891,12-07-2024 00:45,4828,65.2,docker kubernetes,1,0,0,,Brazil,55+,male,Docker Kubernetes Academy,4.3
+U043,VID899,19-07-2024 09:31,1576,93.9,docker kubernetes,1,1,1,Helpful examples.,Brazil,55+,male,Docker Kubernetes Studio,5
+U043,VID289,26-07-2024 17:45,5046,84.2,backend,0,0,0,,Brazil,55+,male,Backend Lab,5
+U043,VID290,31-07-2024 07:14,2971,56.1,backend,1,0,0,,Brazil,55+,male,Backend Tutorials,4
+U043,VID918,09-08-2024 08:00,1742,90.4,docker kubernetes,0,1,0,,Brazil,55+,male,Docker Kubernetes Lab,4.7
+U043,VID898,11-08-2024 07:42,5218,68.4,docker kubernetes,1,0,0,,Brazil,55+,male,Docker Kubernetes ,3.8
+U043,VID916,13-08-2024 10:34,1398,76.3,docker kubernetes,0,0,0,,Brazil,55+,male,Docker Kubernetes Hub,3.3
+U043,VID272,17-08-2024 17:32,1482,69,frontend,1,0,0,,Brazil,55+,male,Frontend Hub,3.9
+U044,VID556,30-12-2024 10:31,2158,88.5,computer vision,1,0,0,,United Kingdom,35-44,female,Computer Vision Hub,4.8
+U044,VID935,04-01-2025 20:47,5064,83.8,interview prep,1,1,0,,United Kingdom,35-44,female,Interview Prep Hub,4.6
+U044,VID944,09-01-2025 21:15,7354,77.7,interview prep,0,0,1,Awesome tutorial!,United Kingdom,35-44,female,Interview Prep Tutorials,3.6
+U044,VID543,15-01-2025 16:08,4142,92.9,computer vision,1,1,1,"Thanks, cleared my doubt.",United Kingdom,35-44,female,Computer Vision Academy,5
+U044,VID924,22-01-2025 15:53,3894,50.1,interview prep,1,0,0,,United Kingdom,35-44,female,Interview Prep Hub,2.7
+U044,VID922,25-01-2025 23:24,2248,71.3,interview prep,0,0,0,,United Kingdom,35-44,female,Interview Prep ,4.5
+U044,VID203,30-01-2025 09:16,944,51.4,web development,1,0,0,,United Kingdom,35-44,female,Web Development Studio,3.1
+U044,VID447,04-02-2025 04:10,3798,78.2,algorithms,1,0,1,Great explanation!,United Kingdom,35-44,female,Algorithms Tutorials,5
+U044,VID601,09-02-2025 09:47,4182,48.3,big data,1,0,0,,United Kingdom,35-44,female,Big Data ,2.6
+U044,VID921,16-02-2025 02:28,6360,94.7,interview prep,1,0,0,,United Kingdom,35-44,female,Interview Prep ,5
+U044,VID538,22-02-2025 17:56,4760,90.4,computer vision,1,1,0,,United Kingdom,35-44,female,Computer Vision Hub,5
+U044,VID459,26-02-2025 12:50,10712,93.7,algorithms,1,0,0,,United Kingdom,35-44,female,Algorithms Studio,4.9
+U044,VID552,26-02-2025 15:13,4206,81.5,computer vision,0,0,0,,United Kingdom,35-44,female,Computer Vision Hub,4
+U045,VID005,20-09-2024 05:29,5936,67.9,data science,1,0,0,,United States,18-24,female,Data Science ,4.2
+U045,VID494,27-09-2024 10:15,4208,93.9,nlp,0,0,0,,United States,18-24,female,Nlp Academy,4.6
+U045,VID520,02-10-2024 00:59,1489,59.8,nlp,1,0,0,,United States,18-24,female,Nlp Tutorials,3.7
+U045,VID500,07-10-2024 09:05,4017,80.6,nlp,1,0,0,,United States,18-24,female,Nlp Academy,4.5
+U045,VID012,13-10-2024 09:15,2760,80.6,data science,1,0,0,,United States,18-24,female,Data Science Tutorials,5
+U045,VID506,20-10-2024 03:09,1192,86.1,nlp,1,1,0,,United States,18-24,female,Nlp Hub,4.8
+U045,VID502,22-10-2024 13:58,11659,100,nlp,1,0,0,,United States,18-24,female,Nlp Hub,4.8
+U045,VID539,29-10-2024 14:58,1284,61.9,computer vision,1,0,0,,United States,18-24,female,Computer Vision Tutorials,4.2
+U045,VID518,03-11-2024 13:39,6881,100,nlp,1,0,0,,United States,18-24,female,Nlp Studio,5
+U046,VID114,26-11-2024 11:11,2346,74.9,python,0,0,0,,Australia,25-34,female,Python Studio,3.4
+U046,VID674,27-11-2024 07:21,3100,75.6,testing qa,0,1,0,,Australia,25-34,female,Testing Qa Hub,4.6
+U046,VID099,30-11-2024 23:19,1475,57.8,python,0,0,0,,Australia,25-34,female,Python Hub,3.5
+U046,VID932,06-12-2024 07:39,2680,94.2,interview prep,1,0,0,,Australia,25-34,female,Interview Prep Academy,5
+U046,VID097,12-12-2024 19:06,5854,100,python,1,0,0,,Australia,25-34,female,Python ,5
+U046,VID090,14-12-2024 13:32,2723,87,python,1,0,0,,Australia,25-34,female,Python Hub,5
+U046,VID945,20-12-2024 13:59,3175,70.9,interview prep,1,0,0,,Australia,25-34,female,Interview Prep Tutorials,4
+U046,VID083,25-12-2024 00:52,3769,89.7,python,1,0,1,Awesome tutorial!,Australia,25-34,female,Python Studio,5
+U046,VID673,29-12-2024 18:12,1201,42.5,testing qa,0,0,0,,Australia,25-34,female,Testing Qa Studio,1.8
+U047,VID911,29-01-2024 16:05,7276,83.5,docker kubernetes,1,1,0,,Japan,35-44,female,Docker Kubernetes Academy,5
+U047,VID143,01-02-2024 11:14,3947,87.4,data visualization,0,0,0,,Japan,35-44,female,Data Visualization Studio,4.8
+U047,VID145,02-02-2024 03:59,3928,80.8,data visualization,0,0,0,,Japan,35-44,female,Data Visualization Studio,3.9
+U047,VID896,03-02-2024 17:03,3348,96.2,docker kubernetes,0,1,1,Could you cover this in more detail?,Japan,35-44,female,Docker Kubernetes ,5
+U047,VID983,06-02-2024 16:26,3134,72.1,ethics in ai,1,0,0,,Japan,35-44,female,Ethics In Ai Lab,3.6
+U047,VID899,08-02-2024 10:23,1368,81.5,docker kubernetes,0,0,0,,Japan,35-44,female,Docker Kubernetes Tutorials,4.2
+U047,VID510,16-02-2024 13:46,4334,63.7,nlp,1,0,0,,Japan,35-44,female,Nlp ,3.9
+U047,VID917,18-02-2024 23:11,2455,77.6,docker kubernetes,1,1,0,,Japan,35-44,female,Docker Kubernetes Lab,5
+U047,VID160,23-02-2024 04:26,2875,74.4,data visualization,1,0,0,,Japan,35-44,female,Data Visualization Studio,4.3
+U047,VID904,27-02-2024 00:43,5469,78,docker kubernetes,1,0,0,,Japan,35-44,female,Docker Kubernetes Academy,4.3
+U047,VID891,05-03-2024 06:42,7405,100,docker kubernetes,1,0,0,,Japan,35-44,female,Docker Kubernetes Academy,4.5
+U047,VID162,13-03-2024 07:47,1171,55.6,data visualization,1,0,0,,Japan,35-44,female,Data Visualization Studio,2.9
+U047,VID442,16-03-2024 21:06,3388,64.5,algorithms,0,0,0,,Japan,35-44,female,Algorithms Hub,3.1
+U048,VID211,30-06-2024 01:01,2995,80.1,web development,1,0,0,,Brazil,25-34,female,Web Development Lab,4.1
+U048,VID144,30-06-2024 13:11,4728,96,data visualization,1,0,0,,Brazil,25-34,female,Data Visualization Studio,5
+U048,VID668,05-07-2024 18:32,4370,89.2,testing qa,1,1,0,,Brazil,25-34,female,Testing Qa Academy,5
+U048,VID141,08-07-2024 02:34,2950,90.8,data visualization,1,0,0,,Brazil,25-34,female,Data Visualization Academy,5
+U048,VID224,13-07-2024 12:03,2404,73.2,web development,1,0,0,,Brazil,25-34,female,Web Development Lab,4.3
+U048,VID157,15-07-2024 12:47,1132,49,data visualization,0,0,0,,Brazil,25-34,female,Data Visualization Tutorials,2.3
+U048,VID148,19-07-2024 03:11,2972,68.6,data visualization,0,0,0,,Brazil,25-34,female,Data Visualization Studio,3.2
+U048,VID219,22-07-2024 23:31,4970,98.7,web development,0,1,0,,Brazil,25-34,female,Web Development ,5
+U048,VID207,25-07-2024 01:31,5993,100,web development,1,0,0,,Brazil,25-34,female,Web Development Studio,5
+U048,VID236,01-08-2024 00:16,9417,99.7,web development,0,1,0,,Brazil,25-34,female,Web Development Tutorials,5
+U049,VID263,28-04-2024 12:42,5168,83.8,frontend,1,0,0,,Japan,25-34,male,Frontend Lab,4.7
+U049,VID453,07-05-2024 01:21,5996,77.6,algorithms,0,0,1,Awesome tutorial!,Japan,25-34,male,Algorithms Lab,4.5
+U049,VID447,14-05-2024 12:51,3449,71,algorithms,1,0,0,,Japan,25-34,male,Algorithms Academy,4.9
+U049,VID999,18-05-2024 15:20,456,57.6,ethics in ai,0,0,0,,Japan,25-34,male,Ethics In Ai Tutorials,2.1
+U049,VID260,23-05-2024 08:43,6495,79.9,frontend,0,0,0,,Japan,25-34,male,Frontend Lab,3.8
+U049,VID446,30-05-2024 03:52,3284,94.5,algorithms,1,0,0,,Japan,25-34,male,Algorithms Hub,5
+U049,VID445,02-06-2024 03:13,4606,100,algorithms,1,0,1,Helpful examples.,Japan,25-34,male,Algorithms Studio,5
+U049,VID992,03-06-2024 10:09,2097,63.7,ethics in ai,1,1,0,,Japan,25-34,male,Ethics In Ai Academy,4.7
+U049,VID454,12-06-2024 05:10,4213,70.5,algorithms,1,0,1,Great explanation!,Japan,25-34,male,Algorithms ,4.9
+U050,VID805,25-06-2024 07:40,3814,57.4,game development,0,0,1,Very practical.,India,18-24,male,Game Development Tutorials,3.1
+U050,VID789,02-07-2024 16:42,3729,92.2,game development,1,1,0,,India,18-24,male,Game Development Academy,5
+U050,VID392,10-07-2024 21:18,1982,53.8,blockchain,1,1,0,,India,18-24,male,Blockchain Lab,3.4
+U050,VID166,17-07-2024 04:40,1678,45.3,data visualization,0,0,0,,India,18-24,male,Data Visualization Lab,2.7
+U050,VID383,20-07-2024 17:18,977,72.3,blockchain,0,0,0,,India,18-24,male,Blockchain ,4.1
+U050,VID167,24-07-2024 18:46,5235,71.1,data visualization,1,0,0,,India,18-24,male,Data Visualization ,4.7
+U050,VID632,30-07-2024 06:24,1861,45.5,distributed systems,1,0,0,,India,18-24,male,Distributed Systems ,3.2
+U050,VID790,01-08-2024 07:59,5703,81.4,game development,1,0,0,,India,18-24,male,Game Development ,4.5
+U050,VID799,08-08-2024 03:33,5529,60,game development,1,0,0,,India,18-24,male,Game Development ,3.4
+U050,VID787,09-08-2024 13:40,1240,81.2,game development,1,0,0,,India,18-24,male,Game Development Hub,5
+U051,VID992,09-11-2024 00:04,2317,70.4,ethics in ai,0,0,0,,United States,55+,male,Ethics In Ai Studio,4
+U051,VID001,14-11-2024 05:02,6196,87.9,data science,1,0,0,,United States,55+,male,Data Science Tutorials,5
+U051,VID003,22-11-2024 07:02,2357,70.6,data science,0,0,0,,United States,55+,male,Data Science Academy,3.1
+U051,VID948,29-11-2024 19:01,2269,79.9,career guidance,0,0,0,,United States,55+,male,Career Guidance ,4.1
+U051,VID987,01-12-2024 15:55,2933,32.6,ethics in ai,1,0,0,,United States,55+,male,Ethics In Ai Studio,2.2
+U051,VID029,04-12-2024 09:57,5031,79.7,data science,0,0,0,,United States,55+,male,Data Science Lab,3.8
+U051,VID949,11-12-2024 21:53,917,74,career guidance,1,1,0,,United States,55+,male,Career Guidance Studio,4.5
+U051,VID975,13-12-2024 11:27,3524,71.2,ethics in ai,0,0,0,,United States,55+,male,Ethics In Ai ,3.9
+U051,VID961,21-12-2024 23:59,696,74.7,career guidance,0,0,0,,United States,55+,male,Career Guidance Academy,3.8
+U051,VID957,29-12-2024 22:45,376,57.4,career guidance,1,1,0,,United States,55+,male,Career Guidance ,4.4
+U051,VID959,01-01-2025 17:28,1519,73.6,career guidance,1,1,1,"Thanks, cleared my doubt.",United States,55+,male,Career Guidance Studio,5
+U051,VID995,09-01-2025 19:53,1710,53.1,ethics in ai,1,0,0,,United States,55+,male,Ethics In Ai Lab,3.4
+U052,VID432,29-02-2024 09:02,2993,76.3,mobile development,1,0,0,,Spain,55+,male,Mobile Development Studio,4.3
+U052,VID715,03-03-2024 23:56,4907,94.2,robotics,1,0,0,,Spain,55+,male,Robotics ,5
+U052,VID711,07-03-2024 13:55,3567,69.9,robotics,1,0,0,,Spain,55+,male,Robotics Tutorials,4.2
+U052,VID431,09-03-2024 18:43,3873,89.8,mobile development,0,1,0,,Spain,55+,male,Mobile Development Studio,4.8
+U052,VID460,17-03-2024 05:09,5162,50.8,algorithms,0,0,0,,Spain,55+,male,Algorithms Tutorials,3.2
+U052,VID717,24-03-2024 04:52,4309,72,robotics,1,0,0,,Spain,55+,male,Robotics ,3.8
+U052,VID429,24-03-2024 10:26,5083,58.3,mobile development,1,0,0,,Spain,55+,male,Mobile Development Studio,3.6
+U052,VID709,29-03-2024 04:59,6265,71.8,robotics,0,0,0,,Spain,55+,male,Robotics Lab,3.6
+U052,VID415,04-04-2024 06:16,2727,100,mobile development,0,0,0,,Spain,55+,male,Mobile Development Hub,4.5
+U052,VID411,11-04-2024 18:51,910,91.1,mobile development,1,0,0,,Spain,55+,male,Mobile Development Hub,4.8
+U052,VID426,12-04-2024 10:49,2269,79.9,mobile development,1,0,0,,Spain,55+,male,Mobile Development Tutorials,4
+U053,VID924,12-10-2024 21:40,6342,81.6,interview prep,1,0,1,Could you cover this in more detail?,India,55+,female,Interview Prep ,4.8
+U053,VID273,18-10-2024 06:26,2964,63.8,backend,0,0,0,,India,55+,female,Backend Tutorials,2.8
+U053,VID926,23-10-2024 14:30,1525,64.3,interview prep,1,0,0,,India,55+,female,Interview Prep ,4.1
+U053,VID257,30-10-2024 10:48,752,91.3,frontend,1,0,0,,India,55+,female,Frontend ,5
+U053,VID247,04-11-2024 17:47,3092,66.8,frontend,1,1,1,Very practical.,India,55+,female,Frontend Hub,4.7
+U053,VID892,11-11-2024 04:08,480,51,docker kubernetes,1,0,0,,India,55+,female,Docker Kubernetes Lab,2.7
+U053,VID880,12-11-2024 16:52,802,100,linux bash,1,1,0,,India,55+,female,Linux Bash Lab,5
+U053,VID261,19-11-2024 07:18,1789,76.3,frontend,0,0,0,,India,55+,female,Frontend Studio,3.4
+U053,VID252,27-11-2024 16:55,4939,97,frontend,0,1,0,,India,55+,female,Frontend Tutorials,5
+U053,VID935,03-12-2024 22:47,5626,93.1,interview prep,1,0,0,,India,55+,female,Interview Prep Lab,5
+U053,VID250,12-12-2024 05:13,1151,88.5,frontend,1,0,1,Awesome tutorial!,India,55+,female,Frontend Academy,5
+U053,VID251,17-12-2024 16:47,2605,65.7,frontend,1,0,0,,India,55+,female,Frontend Studio,2.9
+U053,VID940,22-12-2024 07:38,8457,78.3,interview prep,1,0,0,,India,55+,female,Interview Prep Studio,4.1
+U054,VID954,28-09-2024 07:40,3557,80.7,career guidance,0,0,0,,Germany,35-44,female,Career Guidance Hub,3.6
+U054,VID869,28-09-2024 22:09,2040,80.8,linux bash,0,0,0,,Germany,35-44,female,Linux Bash Tutorials,4.1
+U054,VID404,30-09-2024 09:16,4971,65.2,blockchain,0,0,0,,Germany,35-44,female,Blockchain Lab,3
+U054,VID872,06-10-2024 12:53,6145,66.9,linux bash,0,0,0,,Germany,35-44,female,Linux Bash Lab,3.4
+U054,VID397,11-10-2024 09:52,4326,70.9,blockchain,0,0,0,,Germany,35-44,female,Blockchain ,4.6
+U054,VID969,20-10-2024 11:56,4716,68.7,career guidance,1,0,0,,Germany,35-44,female,Career Guidance Studio,4.3
+U054,VID396,23-10-2024 02:12,2157,70.8,blockchain,1,0,0,,Germany,35-44,female,Blockchain Tutorials,3.4
+U054,VID385,29-10-2024 07:16,4445,99.1,blockchain,1,0,0,,Germany,35-44,female,Blockchain Tutorials,5
+U054,VID961,29-10-2024 16:33,932,100,career guidance,1,0,0,,Germany,35-44,female,Career Guidance Tutorials,5
+U054,VID878,03-11-2024 04:53,4287,100,linux bash,1,0,0,,Germany,35-44,female,Linux Bash ,5
+U054,VID955,06-11-2024 09:05,4042,82.1,career guidance,0,0,0,,Germany,35-44,female,Career Guidance Hub,3.9
+U055,VID191,18-02-2024 08:58,3551,82.7,sql databases,1,0,0,,Germany,35-44,female,Sql Databases Lab,4.9
+U055,VID982,21-02-2024 20:55,1997,64.2,ethics in ai,1,0,0,,Germany,35-44,female,Ethics In Ai Tutorials,3.2
+U055,VID998,26-02-2024 10:57,3274,31.8,ethics in ai,0,0,0,,Germany,35-44,female,Ethics In Ai ,1.2
+U055,VID363,02-03-2024 09:43,3523,92.1,cybersecurity,0,0,0,,Germany,35-44,female,Cybersecurity Hub,4.6
+U055,VID368,05-03-2024 23:28,5170,93,cybersecurity,0,0,0,,Germany,35-44,female,Cybersecurity ,4.8
+U055,VID970,13-03-2024 15:51,1173,77.9,ethics in ai,0,0,0,,Germany,35-44,female,Ethics In Ai Academy,4.1
+U055,VID999,20-03-2024 20:17,482,60.9,ethics in ai,0,0,0,,Germany,35-44,female,Ethics In Ai Studio,2.4
+U055,VID190,28-03-2024 03:28,2026,87,sql databases,0,0,0,,Germany,35-44,female,Sql Databases Lab,3.9
+U055,VID374,30-03-2024 01:07,1246,89.8,cybersecurity,0,0,1,"Thanks, cleared my doubt.",Germany,35-44,female,Cybersecurity ,5
+U055,VID376,02-04-2024 00:25,1630,70.6,cybersecurity,0,1,0,,Germany,35-44,female,Cybersecurity ,4.2
+U055,VID829,09-04-2024 10:25,6104,65.1,ui/ux design,1,0,0,,Germany,35-44,female,Ui/ux Design Lab,3.3
+U055,VID370,17-04-2024 05:13,5015,46.5,cybersecurity,0,0,0,,Germany,35-44,female,Cybersecurity Studio,3
+U055,VID186,24-04-2024 03:39,4787,81.9,sql databases,0,1,0,,Germany,35-44,female,Sql Databases Academy,4.5
+U056,VID918,31-12-2024 06:26,1549,80.4,docker kubernetes,1,0,0,,India,18-24,male,Docker Kubernetes Hub,4.3
+U056,VID989,07-01-2025 09:23,3030,62.1,ethics in ai,1,0,0,,India,18-24,male,Ethics In Ai ,3.9
+U056,VID232,10-01-2025 14:20,1533,75.1,web development,0,0,0,,India,18-24,male,Web Development Studio,3.9
+U056,VID909,16-01-2025 14:43,1632,86.6,docker kubernetes,0,0,0,,India,18-24,male,Docker Kubernetes Hub,4.6
+U056,VID891,20-01-2025 05:22,7168,96.8,docker kubernetes,1,1,0,,India,18-24,male,Docker Kubernetes Hub,5
+U056,VID894,23-01-2025 19:43,1122,78.8,docker kubernetes,0,0,0,,India,18-24,male,Docker Kubernetes Hub,3.2
+U056,VID214,31-01-2025 22:48,8989,81.3,web development,0,0,0,,India,18-24,male,Web Development Academy,4
+U056,VID917,04-02-2025 07:56,2540,80.3,docker kubernetes,1,0,0,,India,18-24,male,Docker Kubernetes Academy,5
+U056,VID679,09-02-2025 10:43,3410,89.7,testing qa,1,1,1,Great explanation!,India,18-24,male,Testing Qa Hub,5
+U056,VID233,14-02-2025 20:05,6159,71.1,web development,0,0,0,,India,18-24,male,Web Development Tutorials,3.9
+U056,VID678,20-02-2025 14:54,2420,76,testing qa,0,1,0,,India,18-24,male,Testing Qa Lab,3.5
+U056,VID237,24-02-2025 14:02,1244,59.5,web development,1,0,0,,India,18-24,male,Web Development Academy,4.1
+U056,VID671,03-03-2025 07:58,4627,100,testing qa,1,0,0,,India,18-24,male,Testing Qa Tutorials,5
+U057,VID315,25-09-2024 00:08,1351,74,cloud computing,1,1,0,,United States,45-54,female,Cloud Computing Tutorials,4.6
+U057,VID012,26-09-2024 03:08,3284,95.9,data science,0,0,0,,United States,45-54,female,Data Science ,5
+U057,VID301,30-09-2024 08:09,2904,87.7,cloud computing,1,1,0,,United States,45-54,female,Cloud Computing Lab,5
+U057,VID305,01-10-2024 10:05,2688,59.9,cloud computing,1,1,0,,United States,45-54,female,Cloud Computing Hub,4.3
+U057,VID029,02-10-2024 21:29,5138,81.4,data science,1,0,0,,United States,45-54,female,Data Science ,4.8
+U057,VID306,06-10-2024 21:32,2634,69.5,cloud computing,1,0,0,,United States,45-54,female,Cloud Computing ,4.5
+U057,VID018,10-10-2024 16:43,1071,73.7,data science,1,0,1,"Thanks, cleared my doubt.",United States,45-54,female,Data Science Tutorials,5
+U057,VID017,13-10-2024 17:08,2519,74.9,data science,1,0,0,,United States,45-54,female,Data Science Tutorials,4.8
+U057,VID327,16-10-2024 15:38,4535,87.6,cloud computing,0,0,0,,United States,45-54,female,Cloud Computing Tutorials,4.3
+U057,VID928,21-10-2024 21:22,2642,70.4,interview prep,1,0,0,,United States,45-54,female,Interview Prep Hub,4.4
+U057,VID922,26-10-2024 10:04,1996,63.3,interview prep,1,0,0,,United States,45-54,female,Interview Prep Hub,4.7
+U057,VID014,01-11-2024 08:45,9779,97.9,data science,0,0,0,,United States,45-54,female,Data Science ,5
+U058,VID845,26-02-2024 01:20,3044,69.2,product management,0,0,0,,Germany,55+,female,Product Management ,2.7
+U058,VID852,29-02-2024 20:49,3133,66.8,product management,1,0,0,,Germany,55+,female,Product Management Academy,4.2
+U058,VID242,04-03-2024 21:46,1996,80.3,web development,1,1,0,,Germany,55+,female,Web Development Academy,5
+U058,VID842,09-03-2024 17:32,4505,82.4,product management,0,0,0,,Germany,55+,female,Product Management Tutorials,3.7
+U058,VID841,14-03-2024 19:13,787,75.9,product management,0,0,0,,Germany,55+,female,Product Management Hub,3.1
+U058,VID833,18-03-2024 16:56,480,72,ui/ux design,0,0,0,,Germany,55+,female,Ui/ux Design Hub,3
+U058,VID865,21-03-2024 18:12,3709,96.5,product management,0,1,1,Could you cover this in more detail?,Germany,55+,female,Product Management ,5
+U058,VID857,25-03-2024 07:29,893,75.7,product management,0,1,0,,Germany,55+,female,Product Management Lab,4.3
+U058,VID230,27-03-2024 22:57,3199,93.6,web development,0,0,0,,Germany,55+,female,Web Development Tutorials,5
+U058,VID229,04-04-2024 20:36,780,71,web development,1,1,0,,Germany,55+,female,Web Development Academy,5
+U058,VID838,05-04-2024 03:58,693,53.3,ui/ux design,0,0,0,,Germany,55+,female,Ui/ux Design Lab,2.3
+U058,VID215,11-04-2024 11:34,3747,56.2,web development,0,0,1,Great explanation!,Germany,55+,female,Web Development Hub,2.9
+U059,VID410,19-10-2024 18:58,2339,78.6,mobile development,1,0,0,,India,55+,female,Mobile Development Academy,4.7
+U059,VID421,27-10-2024 08:45,8009,92.6,mobile development,1,0,0,,India,55+,female,Mobile Development Tutorials,5
+U059,VID414,02-11-2024 17:40,10067,97,mobile development,1,0,0,,India,55+,female,Mobile Development Hub,5
+U059,VID210,11-11-2024 07:08,2682,54.2,web development,0,0,0,,India,55+,female,Web Development Tutorials,2.9
+U059,VID409,12-11-2024 18:54,1094,70,mobile development,1,0,0,,India,55+,female,Mobile Development ,3.8
+U059,VID926,20-11-2024 08:43,1801,75.9,interview prep,0,0,0,,India,55+,female,Interview Prep Lab,3.4
+U059,VID925,24-11-2024 10:11,1288,78.7,interview prep,1,0,0,,India,55+,female,Interview Prep Lab,5
+U059,VID417,26-11-2024 14:44,480,69.5,mobile development,1,0,0,,India,55+,female,Mobile Development Lab,4.5
+U059,VID209,28-11-2024 08:46,415,56.5,web development,1,1,1,Great explanation!,India,55+,female,Web Development Studio,3.9
+U059,VID423,06-12-2024 03:57,6507,96.9,mobile development,0,0,0,,India,55+,female,Mobile Development Tutorials,4.8
+U060,VID599,16-04-2024 06:35,3824,75.1,big data,0,0,0,,United States,35-44,male,Big Data Lab,3.4
+U060,VID809,17-04-2024 08:09,2651,75,game development,0,0,0,,United States,35-44,male,Game Development ,3.4
+U060,VID575,23-04-2024 09:26,4883,75.7,big data,0,1,1,Awesome tutorial!,United States,35-44,male,Big Data Lab,4.6
+U060,VID576,02-05-2024 00:23,3799,79.6,big data,0,0,0,,United States,35-44,male,Big Data Tutorials,3.7
+U060,VID212,02-05-2024 09:48,1762,80.9,web development,1,0,0,,United States,35-44,male,Web Development Lab,5
+U060,VID215,07-05-2024 00:31,4814,72.2,web development,0,1,0,,United States,35-44,male,Web Development Tutorials,4.1
+U060,VID244,12-05-2024 06:17,2304,57.3,web development,1,1,0,,United States,35-44,male,Web Development Hub,3.8
+U060,VID211,20-05-2024 04:25,2992,80,web development,1,1,0,,United States,35-44,male,Web Development ,5
+U060,VID596,21-05-2024 18:45,966,61.5,big data,1,0,0,,United States,35-44,male,Big Data Tutorials,3.5
+U061,VID068,24-12-2024 12:22,3434,83.3,machine learning,0,0,0,,India,35-44,male,Machine Learning Tutorials,3.7
+U061,VID636,26-12-2024 19:15,615,62.9,software engineering,1,1,0,,India,35-44,male,Software Engineering Studio,3.7
+U061,VID041,30-12-2024 03:13,2836,90.2,machine learning,1,0,0,,India,35-44,male,Machine Learning Hub,5
+U061,VID644,03-01-2025 05:53,1269,18.1,software engineering,0,0,0,,India,35-44,male,Software Engineering ,0.2
+U061,VID651,09-01-2025 15:40,2486,100,software engineering,1,0,0,,India,35-44,male,Software Engineering Studio,5
+U061,VID637,15-01-2025 04:37,1929,83.4,software engineering,1,0,0,,India,35-44,male,Software Engineering Lab,4.8
+U061,VID649,22-01-2025 16:10,1570,80,software engineering,1,1,0,,India,35-44,male,Software Engineering Tutorials,5
+U061,VID056,28-01-2025 20:20,6140,100,machine learning,1,1,1,Could you cover this in more detail?,India,35-44,male,Machine Learning ,5
+U061,VID298,02-02-2025 13:40,1083,65.1,backend,0,0,0,,India,35-44,male,Backend Hub,3.2
+U062,VID328,10-06-2024 07:42,6808,98,cloud computing,1,0,0,,United Kingdom,25-34,male,Cloud Computing Studio,5
+U062,VID326,15-06-2024 11:53,9451,85.7,cloud computing,1,0,0,,United Kingdom,25-34,male,Cloud Computing Tutorials,5
+U062,VID374,19-06-2024 00:19,1254,90.4,cybersecurity,1,0,0,,United Kingdom,25-34,male,Cybersecurity Academy,5
+U062,VID985,26-06-2024 13:01,1622,79.7,ethics in ai,1,0,0,,United Kingdom,25-34,male,Ethics In Ai ,4.3
+U062,VID991,03-07-2024 14:43,919,60.8,ethics in ai,1,1,0,,United Kingdom,25-34,male,Ethics In Ai Studio,4.5
+U062,VID996,10-07-2024 08:20,4293,76.7,ethics in ai,1,0,0,,United Kingdom,25-34,male,Ethics In Ai Hub,4.7
+U062,VID990,16-07-2024 03:35,1302,83.9,ethics in ai,1,0,0,,United Kingdom,25-34,male,Ethics In Ai Studio,4.8
+U062,VID989,23-07-2024 04:00,3191,65.4,ethics in ai,1,0,1,Could you cover this in more detail?,United Kingdom,25-34,male,Ethics In Ai Studio,4.2
+U062,VID329,28-07-2024 18:16,9651,91.3,cloud computing,0,0,0,,United Kingdom,25-34,male,Cloud Computing Studio,4
+U062,VID995,31-07-2024 17:41,3079,95.6,ethics in ai,0,0,0,,United Kingdom,25-34,male,Ethics In Ai Lab,4.4
+U063,VID616,18-01-2024 17:46,1418,64.3,distributed systems,1,0,0,,Canada,45-54,female,Distributed Systems Academy,4.2
+U063,VID027,20-01-2024 16:48,4920,75.6,data science,1,0,0,,Canada,45-54,female,Data Science Hub,4.8
+U063,VID020,28-01-2024 17:32,2355,83.4,data science,0,0,0,,Canada,45-54,female,Data Science Hub,3.9
+U063,VID607,06-02-2024 02:30,9560,82.9,distributed systems,1,0,0,,Canada,45-54,female,Distributed Systems Hub,5
+U063,VID618,10-02-2024 13:24,375,60.9,distributed systems,1,0,0,,Canada,45-54,female,Distributed Systems Tutorials,4
+U063,VID625,16-02-2024 13:15,3506,80.7,distributed systems,1,0,0,,Canada,45-54,female,Distributed Systems ,4.2
+U063,VID842,20-02-2024 14:35,3767,68.9,product management,0,0,0,,Canada,45-54,female,Product Management Hub,3.9
+U063,VID632,22-02-2024 00:29,3718,90.9,distributed systems,1,1,0,,Canada,45-54,female,Distributed Systems ,5
+U063,VID007,25-02-2024 13:48,9808,90.5,data science,1,0,0,,Canada,45-54,female,Data Science Hub,5
+U063,VID032,05-03-2024 16:49,3496,66.5,data science,1,1,0,,Canada,45-54,female,Data Science Academy,4.7
+U064,VID123,08-01-2024 01:00,1602,62.3,statistics,0,0,0,,Australia,18-24,female,Statistics Tutorials,2.9
+U064,VID154,15-01-2024 06:25,6882,66.9,data visualization,1,0,0,,Australia,18-24,female,Data Visualization Tutorials,3.1
+U064,VID545,20-01-2024 00:45,8573,98.1,computer vision,0,1,0,,Australia,18-24,female,Computer Vision Studio,5
+U064,VID132,28-01-2024 02:27,2391,91.3,statistics,1,0,0,,Australia,18-24,female,Statistics Lab,5
+U064,VID025,01-02-2024 23:08,3168,100,data science,1,0,0,,Australia,18-24,female,Data Science Tutorials,5
+U064,VID119,06-02-2024 21:46,3315,56.6,statistics,1,0,1,"Thanks, cleared my doubt.",Australia,18-24,female,Statistics Tutorials,3.1
+U064,VID024,08-02-2024 23:16,6129,66.8,data science,1,1,0,,Australia,18-24,female,Data Science Academy,4.4
+U064,VID159,14-02-2024 05:40,8010,71.3,data visualization,1,0,0,,Australia,18-24,female,Data Visualization Hub,4.6
+U064,VID005,16-02-2024 01:58,7868,90,data science,1,1,0,,Australia,18-24,female,Data Science Tutorials,5
+U064,VID131,20-02-2024 09:46,5604,62.8,statistics,1,1,0,,Australia,18-24,female,Statistics Tutorials,4.8
+U064,VID155,21-02-2024 15:33,2494,47.9,data visualization,0,1,0,,Australia,18-24,female,Data Visualization Lab,2.8
+U064,VID152,01-03-2024 14:54,4126,55.5,data visualization,1,0,0,,Australia,18-24,female,Data Visualization ,3.5
+U064,VID007,06-03-2024 11:45,7369,68,data science,0,0,0,,Australia,18-24,female,Data Science Academy,3.2
+U065,VID564,22-03-2024 01:26,3670,75.7,computer vision,1,0,0,,Canada,25-34,female,Computer Vision Lab,4.2
+U065,VID289,23-03-2024 16:45,4009,66.9,backend,1,0,0,,Canada,25-34,female,Backend Tutorials,4.1
+U065,VID572,25-03-2024 14:02,3086,61.6,computer vision,1,0,0,,Canada,25-34,female,Computer Vision Tutorials,3.7
+U065,VID162,29-03-2024 21:29,1552,73.7,data visualization,1,0,0,,Canada,25-34,female,Data Visualization Academy,4.2
+U065,VID280,04-04-2024 23:21,3252,52.4,backend,1,0,0,,Canada,25-34,female,Backend Studio,3.1
+U065,VID560,13-04-2024 03:09,5268,86.1,computer vision,0,0,0,,Canada,25-34,female,Computer Vision Studio,4.4
+U065,VID276,16-04-2024 13:43,1961,59.5,backend,1,0,1,Awesome tutorial!,Canada,25-34,female,Backend Tutorials,3.7
+U065,VID147,22-04-2024 09:44,3535,75.7,data visualization,1,0,0,,Canada,25-34,female,Data Visualization Tutorials,4.1
+U065,VID541,23-04-2024 09:52,3163,100,computer vision,1,0,0,,Canada,25-34,female,Computer Vision Lab,5
+U066,VID393,09-10-2024 07:55,5703,70.9,blockchain,0,0,1,Could you cover this in more detail?,Japan,35-44,female,Blockchain ,4.3
+U066,VID400,13-10-2024 18:09,2908,85.9,blockchain,1,0,0,,Japan,35-44,female,Blockchain ,4.9
+U066,VID387,17-10-2024 00:58,3342,42.3,blockchain,0,0,0,,Japan,35-44,female,Blockchain Lab,2.4
+U066,VID246,20-10-2024 13:23,4080,51,web development,1,0,0,,Japan,35-44,female,Web Development Lab,3.8
+U066,VID407,22-10-2024 04:26,4898,87.1,blockchain,0,0,0,,Japan,35-44,female,Blockchain Hub,3.9
+U066,VID938,28-10-2024 17:32,6040,87.8,interview prep,0,0,0,,Japan,35-44,female,Interview Prep Tutorials,4.9
+U066,VID335,31-10-2024 06:58,6928,64.2,devops,1,0,0,,Japan,35-44,female,Devops Hub,3.9
+U066,VID945,04-11-2024 21:07,4277,95.5,interview prep,1,0,0,,Japan,35-44,female,Interview Prep Studio,5
+U066,VID339,07-11-2024 13:46,5977,95.1,devops,1,1,0,,Japan,35-44,female,Devops Tutorials,5
+U066,VID352,14-11-2024 21:02,3080,82.8,devops,0,0,0,,Japan,35-44,female,Devops Tutorials,4.3
+U066,VID354,22-11-2024 06:52,3053,66.5,devops,1,0,0,,Japan,35-44,female,Devops Academy,4.3
+U067,VID270,26-12-2024 01:33,3830,56.8,frontend,0,0,0,,United States,35-44,male,Frontend Tutorials,2.8
+U067,VID327,27-12-2024 20:27,2873,55.5,cloud computing,1,0,0,,United States,35-44,male,Cloud Computing Studio,3.4
+U067,VID264,31-12-2024 12:08,4164,82.4,frontend,0,0,0,,United States,35-44,male,Frontend ,4.3
+U067,VID187,04-01-2025 13:04,4855,71.8,sql databases,0,0,0,,United States,35-44,male,Sql Databases ,3.4
+U067,VID256,12-01-2025 06:40,3580,65.5,frontend,0,0,0,,United States,35-44,male,Frontend Tutorials,3.6
+U067,VID304,13-01-2025 18:39,1733,84.5,cloud computing,0,0,0,,United States,35-44,male,Cloud Computing ,3.6
+U067,VID300,20-01-2025 02:57,4864,100,cloud computing,1,0,1,Helpful examples.,United States,35-44,male,Cloud Computing Hub,5
+U067,VID265,21-01-2025 07:55,834,16.9,frontend,0,0,0,,United States,35-44,male,Frontend Tutorials,1.1
+U067,VID188,26-01-2025 21:53,4499,91.4,sql databases,1,0,0,,United States,35-44,male,Sql Databases Hub,5
+U067,VID179,31-01-2025 17:09,11017,98.7,sql databases,1,1,0,,United States,35-44,male,Sql Databases Lab,5
+U067,VID306,04-02-2025 12:38,2906,76.7,cloud computing,1,0,0,,United States,35-44,male,Cloud Computing Lab,4.7
+U068,VID757,02-07-2024 16:10,807,49.1,embedded systems,1,0,0,,India,25-34,male,Embedded Systems Academy,3.6
+U068,VID754,05-07-2024 23:01,2914,74.1,iot,0,0,0,,India,25-34,male,Iot Tutorials,3.4
+U068,VID777,11-07-2024 20:52,1559,83.6,embedded systems,0,0,0,,India,25-34,male,Embedded Systems Lab,3.7
+U068,VID737,12-07-2024 05:06,5760,97.2,iot,1,0,0,,India,25-34,male,Iot Lab,5
+U068,VID389,13-07-2024 07:02,6431,95.7,blockchain,0,0,0,,India,25-34,male,Blockchain ,4.8
+U068,VID771,15-07-2024 20:23,1175,61.2,embedded systems,1,1,0,,India,25-34,male,Embedded Systems Academy,4.1
+U068,VID742,21-07-2024 20:39,6304,57,iot,0,0,0,,India,25-34,male,Iot Academy,2.7
+U068,VID693,22-07-2024 19:18,4718,66.3,mathematics,1,0,0,,India,25-34,male,Mathematics ,3.7
+U068,VID748,30-07-2024 18:04,1983,96.5,iot,0,0,0,,India,25-34,male,Iot Tutorials,4.2
+U068,VID752,04-08-2024 03:41,1206,83.7,iot,1,0,0,,India,25-34,male,Iot Hub,4.8
+U068,VID747,06-08-2024 00:02,4524,100,iot,1,0,1,Helpful examples.,India,25-34,male,Iot Tutorials,5
+U068,VID440,13-08-2024 10:47,3132,68,algorithms,0,0,1,Helpful examples.,India,25-34,male,Algorithms Hub,3.9
+U068,VID388,17-08-2024 08:01,2585,100,blockchain,1,1,0,,India,25-34,male,Blockchain Academy,5
+U069,VID780,12-09-2024 14:19,3475,75.2,embedded systems,1,0,0,,Japan,25-34,male,Embedded Systems Studio,4
+U069,VID873,18-09-2024 02:25,6320,80.4,linux bash,1,0,0,,Japan,25-34,male,Linux Bash Tutorials,4.5
+U069,VID139,18-09-2024 17:36,4044,85.5,statistics,1,0,1,Great explanation!,Japan,25-34,male,Statistics Studio,5
+U069,VID040,27-09-2024 21:27,9497,87.6,machine learning,1,1,0,,Japan,25-34,male,Machine Learning Hub,5
+U069,VID126,02-10-2024 01:06,5296,100,statistics,1,1,0,,Japan,25-34,male,Statistics Tutorials,5
+U069,VID882,09-10-2024 20:50,2857,76.8,linux bash,1,0,0,,Japan,25-34,male,Linux Bash Studio,3.9
+U069,VID132,18-10-2024 08:58,2372,90.6,statistics,1,0,0,,Japan,25-34,male,Statistics Studio,5
+U069,VID134,22-10-2024 12:12,5166,80.1,statistics,0,0,0,,Japan,25-34,male,Statistics Tutorials,4.2
+U069,VID125,23-10-2024 23:21,8172,68.9,statistics,1,0,1,Awesome tutorial!,Japan,25-34,male,Statistics Studio,4.6
+U069,VID066,27-10-2024 17:44,3271,84.1,machine learning,0,1,0,,Japan,25-34,male,Machine Learning Tutorials,4.3
+U069,VID870,01-11-2024 10:43,3163,69.1,linux bash,0,0,0,,Japan,25-34,male,Linux Bash Studio,3.6
+U069,VID825,07-11-2024 01:56,1759,89.2,ui/ux design,0,0,0,,Japan,25-34,male,Ui/ux Design Academy,4.3
+U069,VID071,11-11-2024 03:03,3331,54.3,machine learning,1,0,0,,Japan,25-34,male,Machine Learning Tutorials,3.5
+U069,VID118,12-11-2024 01:35,686,82.5,statistics,1,0,0,,Japan,25-34,male,Statistics Academy,5
+U070,VID758,28-02-2024 00:55,4511,90,embedded systems,0,1,0,,Japan,18-24,male,Embedded Systems ,5
+U070,VID129,05-03-2024 12:11,9761,85.1,statistics,1,1,0,,Japan,18-24,male,Statistics Lab,5
+U070,VID770,09-03-2024 20:22,9933,96.7,embedded systems,1,1,0,,Japan,18-24,male,Embedded Systems Academy,5
+U070,VID120,15-03-2024 05:27,2354,99.1,statistics,1,0,0,,Japan,18-24,male,Statistics Studio,5
+U070,VID726,20-03-2024 08:23,3193,83.2,robotics,1,0,0,,Japan,18-24,male,Robotics Hub,4.8
+U070,VID710,24-03-2024 13:40,3055,100,robotics,1,1,0,,Japan,18-24,male,Robotics ,5
+U070,VID730,28-03-2024 11:38,8519,79.5,robotics,1,1,0,,Japan,18-24,male,Robotics Academy,5
+U070,VID717,06-04-2024 00:26,3699,61.8,robotics,1,0,0,,Japan,18-24,male,Robotics ,4
+U070,VID731,11-04-2024 19:45,5938,86.3,robotics,1,0,0,,Japan,18-24,male,Robotics Academy,4.9
+U070,VID126,13-04-2024 11:23,4199,79.3,statistics,0,0,0,,Japan,18-24,male,Statistics Academy,4.1
+U070,VID777,16-04-2024 12:18,1421,76.2,embedded systems,1,0,0,,Japan,18-24,male,Embedded Systems Hub,3.9
+U071,VID295,27-08-2024 02:04,3392,95.9,backend,1,0,0,,India,25-34,female,Backend Hub,5
+U071,VID292,29-08-2024 09:19,4376,76.6,backend,1,1,0,,India,25-34,female,Backend Academy,5
+U071,VID275,05-09-2024 02:34,1668,72.5,backend,1,0,0,,India,25-34,female,Backend Lab,3.8
+U071,VID730,06-09-2024 11:00,8497,79.3,robotics,0,0,0,,India,25-34,female,Robotics Hub,2.6
+U071,VID289,06-09-2024 21:35,4177,69.7,backend,1,0,0,,India,25-34,female,Backend Hub,4.3
+U071,VID458,09-09-2024 01:37,2419,100,algorithms,1,0,0,,India,25-34,female,Algorithms Hub,5
+U071,VID435,10-09-2024 23:37,1933,49.8,algorithms,1,0,0,,India,25-34,female,Algorithms Tutorials,3.4
+U071,VID716,16-09-2024 10:36,6124,91.8,robotics,1,0,0,,India,25-34,female,Robotics ,5
+U071,VID439,21-09-2024 05:05,7126,75,algorithms,0,0,1,Helpful examples.,India,25-34,female,Algorithms Academy,3.8
+U071,VID447,29-09-2024 19:47,3230,66.5,algorithms,0,1,0,,India,25-34,female,Algorithms Lab,2.5
+U071,VID456,02-10-2024 20:19,1697,63.9,algorithms,1,0,0,,India,25-34,female,Algorithms Hub,4.3
+U072,VID144,06-04-2024 21:26,3546,72,data visualization,1,1,0,,India,25-34,female,Data Visualization Tutorials,3.8
+U072,VID151,12-04-2024 08:51,3895,80.2,data visualization,1,1,0,,India,25-34,female,Data Visualization ,5
+U072,VID439,20-04-2024 03:52,4846,51,algorithms,0,1,0,,India,25-34,female,Algorithms Studio,3
+U072,VID445,21-04-2024 14:44,3624,78.7,algorithms,0,0,0,,India,25-34,female,Algorithms Studio,3.8
+U072,VID460,25-04-2024 19:14,8811,86.7,algorithms,0,0,1,Great explanation!,India,25-34,female,Algorithms Hub,4.2
+U072,VID147,03-05-2024 06:59,3946,84.5,data visualization,1,0,0,,India,25-34,female,Data Visualization Lab,4.8
+U072,VID446,06-05-2024 21:34,2864,82.4,algorithms,1,1,0,,India,25-34,female,Algorithms Lab,5
+U072,VID157,14-05-2024 22:54,1756,76,data visualization,1,0,0,,India,25-34,female,Data Visualization ,4.8
+U072,VID154,22-05-2024 00:26,7520,73.1,data visualization,1,1,0,,India,25-34,female,Data Visualization ,5
+U072,VID160,23-05-2024 09:12,3772,97.6,data visualization,0,0,0,,India,25-34,female,Data Visualization Academy,4.8
+U072,VID639,29-05-2024 01:01,2026,89.6,software engineering,1,1,0,,India,25-34,female,Software Engineering Hub,5
+U073,VID366,31-12-2024 00:15,6489,97.7,cybersecurity,1,0,0,,Australia,35-44,male,Cybersecurity Studio,5
+U073,VID598,08-01-2025 23:21,617,100,big data,1,1,0,,Australia,35-44,male,Big Data Academy,5
+U073,VID368,11-01-2025 21:38,3769,67.8,cybersecurity,1,0,0,,Australia,35-44,male,Cybersecurity Lab,4.8
+U073,VID604,13-01-2025 13:08,8275,100,big data,1,0,0,,Australia,35-44,male,Big Data Academy,5
+U073,VID360,16-01-2025 17:24,4845,67.9,cybersecurity,1,0,0,,Australia,35-44,male,Cybersecurity Studio,4.1
+U073,VID605,20-01-2025 13:31,1130,79.5,big data,1,0,0,,Australia,35-44,male,Big Data Lab,5
+U073,VID362,24-01-2025 03:23,1887,68.9,cybersecurity,0,1,0,,Australia,35-44,male,Cybersecurity ,3.6
+U073,VID591,28-01-2025 19:19,3895,79.3,big data,0,1,0,,Australia,35-44,male,Big Data Tutorials,4.9
+U073,VID579,01-02-2025 15:34,637,85.2,big data,1,0,0,,Australia,35-44,male,Big Data Tutorials,3.8
+U073,VID185,06-02-2025 11:37,3614,58.8,sql databases,0,0,0,,Australia,35-44,male,Sql Databases ,3.2
+U074,VID484,17-12-2024 01:10,5778,98.5,system design,1,0,1,"Thanks, cleared my doubt.",Brazil,25-34,female,System Design Hub,5
+U074,VID836,22-12-2024 04:05,2206,74,ui/ux design,0,0,0,,Brazil,25-34,female,Ui/ux Design Academy,4.3
+U074,VID472,26-12-2024 07:46,1387,72.7,system design,1,0,0,,Brazil,25-34,female,System Design Lab,4.7
+U074,VID481,31-12-2024 09:07,8026,93.4,system design,1,0,1,"Thanks, cleared my doubt.",Brazil,25-34,female,System Design ,5
+U074,VID469,06-01-2025 13:42,5470,87.1,system design,1,1,1,Great explanation!,Brazil,25-34,female,System Design ,5
+U074,VID822,11-01-2025 17:02,7770,76.2,ui/ux design,0,0,0,,Brazil,25-34,female,Ui/ux Design Hub,3.4
+U074,VID476,14-01-2025 17:19,1853,66,system design,1,0,1,Great explanation!,Brazil,25-34,female,System Design Academy,4.1
+U074,VID471,19-01-2025 08:56,3660,87.9,system design,1,0,0,,Brazil,25-34,female,System Design ,5
+U074,VID404,24-01-2025 10:56,6191,81.2,blockchain,1,0,0,,Brazil,25-34,female,Blockchain Studio,4.6
+U074,VID823,25-01-2025 16:45,1918,80,ui/ux design,1,0,0,,Brazil,25-34,female,Ui/ux Design ,4.6
+U075,VID373,30-07-2024 16:05,3960,66.1,cybersecurity,1,0,0,,United Kingdom,35-44,female,Cybersecurity Lab,3.9
+U075,VID599,02-08-2024 01:26,5093,100,big data,1,0,0,,United Kingdom,35-44,female,Big Data Academy,5
+U075,VID270,07-08-2024 05:23,5934,88,frontend,0,0,0,,United Kingdom,35-44,female,Frontend Lab,3.9
+U075,VID258,13-08-2024 23:37,4126,69.9,frontend,0,0,0,,United Kingdom,35-44,female,Frontend Academy,3.6
+U075,VID364,21-08-2024 14:52,884,67,cybersecurity,1,0,0,,United Kingdom,35-44,female,Cybersecurity Studio,4.6
+U075,VID602,28-08-2024 01:53,2924,48.8,big data,0,0,0,,United Kingdom,35-44,female,Big Data Lab,3
+U075,VID262,30-08-2024 21:53,11074,97.2,frontend,1,0,0,,United Kingdom,35-44,female,Frontend Tutorials,5
+U075,VID264,06-09-2024 02:38,4134,81.8,frontend,1,0,1,Great explanation!,United Kingdom,35-44,female,Frontend ,5
+U075,VID374,12-09-2024 15:28,1090,78.6,cybersecurity,1,0,0,,United Kingdom,35-44,female,Cybersecurity Studio,4.7
+U075,VID250,20-09-2024 12:01,861,66.2,frontend,0,0,0,,United Kingdom,35-44,female,Frontend Academy,3.1
+U075,VID379,23-09-2024 11:42,8662,85.1,cybersecurity,1,0,0,,United Kingdom,35-44,female,Cybersecurity Lab,4.1
+U075,VID247,24-09-2024 05:02,2467,53.3,frontend,0,0,1,Could you cover this in more detail?,United Kingdom,35-44,female,Frontend ,3.1
+U076,VID946,06-02-2024 17:24,6198,89.3,career guidance,1,1,0,,Canada,18-24,female,Career Guidance Studio,5
+U076,VID786,11-02-2024 18:57,4385,69.3,game development,1,0,0,,Canada,18-24,female,Game Development Academy,3.7
+U076,VID736,13-02-2024 07:45,953,63,iot,1,0,0,,Canada,18-24,female,Iot Tutorials,3.8
+U076,VID747,17-02-2024 11:42,4524,100,iot,1,0,0,,Canada,18-24,female,Iot Tutorials,5
+U076,VID735,22-02-2024 22:54,1093,67.2,iot,1,0,0,,Canada,18-24,female,Iot Academy,4.3
+U076,VID733,25-02-2024 09:08,2602,58.7,iot,1,0,0,,Canada,18-24,female,Iot Tutorials,3.5
+U076,VID960,04-03-2024 11:53,3145,63.2,career guidance,0,0,0,,Canada,18-24,female,Career Guidance Studio,3.6
+U076,VID734,04-03-2024 13:14,3092,100,iot,1,0,1,Awesome tutorial!,Canada,18-24,female,Iot ,5
+U076,VID961,05-03-2024 05:20,541,58.1,career guidance,1,0,0,,Canada,18-24,female,Career Guidance Tutorials,3.6
+U076,VID753,07-03-2024 17:11,1418,78.5,iot,1,0,0,,Canada,18-24,female,Iot ,4.8
+U076,VID953,14-03-2024 08:02,4134,69.4,career guidance,0,0,0,,Canada,18-24,female,Career Guidance Hub,3.8
+U076,VID809,16-03-2024 01:48,3301,93.4,game development,1,0,0,,Canada,18-24,female,Game Development Tutorials,5
+U077,VID737,22-08-2024 00:17,4379,73.9,iot,1,0,0,,Spain,35-44,male,Iot Hub,4.3
+U077,VID772,24-08-2024 06:52,2222,52.1,embedded systems,0,0,0,,Spain,35-44,male,Embedded Systems ,3.2
+U077,VID576,30-08-2024 06:44,2429,50.9,big data,1,0,1,Helpful examples.,Spain,35-44,male,Big Data Lab,3.5
+U077,VID747,05-09-2024 05:20,3682,81.4,iot,1,1,0,,Spain,35-44,male,Iot ,5
+U077,VID770,11-09-2024 17:00,9131,88.9,embedded systems,1,0,0,,Spain,35-44,male,Embedded Systems Studio,4.8
+U077,VID583,15-09-2024 00:58,1694,76.8,big data,1,0,0,,Spain,35-44,male,Big Data Lab,4.1
+U077,VID595,18-09-2024 10:33,10341,89.6,big data,1,0,0,,Spain,35-44,male,Big Data Lab,5
+U077,VID755,27-09-2024 09:42,1713,70.5,embedded systems,1,0,0,,Spain,35-44,male,Embedded Systems Tutorials,4.1
+U077,VID149,04-10-2024 19:46,3701,65.1,data visualization,1,0,0,,Spain,35-44,male,Data Visualization Tutorials,3.3
+U077,VID600,11-10-2024 16:40,2546,67.5,big data,1,0,0,,Spain,35-44,male,Big Data Tutorials,3.5
+U077,VID746,15-10-2024 11:43,3433,71.2,iot,1,0,0,,Spain,35-44,male,Iot ,3.8
+U077,VID603,24-10-2024 04:07,3833,88.4,big data,1,0,0,,Spain,35-44,male,Big Data Lab,5
+U077,VID759,28-10-2024 17:05,2136,84.6,embedded systems,1,0,0,,Spain,35-44,male,Embedded Systems Studio,5
+U077,VID735,31-10-2024 18:10,1114,68.5,iot,0,0,0,,Spain,35-44,male,Iot Studio,3.6
+U078,VID631,04-12-2024 00:36,1961,76.7,distributed systems,0,0,0,,United States,55+,male,Distributed Systems Hub,4.7
+U078,VID946,08-12-2024 00:00,5198,74.9,career guidance,1,0,0,,United States,55+,male,Career Guidance Academy,4.9
+U078,VID012,16-12-2024 15:05,2846,83.1,data science,1,0,0,,United States,55+,male,Data Science Studio,4.9
+U078,VID966,22-12-2024 19:37,2123,62.3,career guidance,0,0,0,,United States,55+,male,Career Guidance Tutorials,2.8
+U078,VID611,25-12-2024 07:01,2457,59.4,distributed systems,1,1,0,,United States,55+,male,Distributed Systems Hub,4.3
+U078,VID613,26-12-2024 22:18,5244,76.6,distributed systems,1,0,0,,United States,55+,male,Distributed Systems Tutorials,5
+U078,VID031,28-12-2024 06:27,2140,66.2,data science,1,0,1,"Thanks, cleared my doubt.",United States,55+,male,Data Science Lab,4.3
+U078,VID969,03-01-2025 19:55,4524,65.9,career guidance,0,0,0,,United States,55+,male,Career Guidance Lab,3.2
+U078,VID962,10-01-2025 20:11,2368,71.7,career guidance,1,0,0,,United States,55+,male,Career Guidance ,4.7
+U078,VID634,11-01-2025 07:34,4230,68.8,distributed systems,1,0,0,,United States,55+,male,Distributed Systems Tutorials,3.8
+U078,VID954,17-01-2025 22:22,4355,98.8,career guidance,0,0,0,,United States,55+,male,Career Guidance Studio,4.7
+U078,VID617,21-01-2025 02:30,1581,70.3,distributed systems,1,0,0,,United States,55+,male,Distributed Systems Academy,4
+U079,VID666,06-08-2024 03:20,2963,75.6,testing qa,1,0,0,,Spain,25-34,female,Testing Qa Tutorials,4.5
+U079,VID421,09-08-2024 11:12,7490,86.6,mobile development,1,0,0,,Spain,25-34,female,Mobile Development Studio,5
+U079,VID422,14-08-2024 06:13,2606,99,mobile development,1,0,0,,Spain,25-34,female,Mobile Development Hub,5
+U079,VID679,14-08-2024 10:15,3577,94.1,testing qa,1,0,0,,Spain,25-34,female,Testing Qa Tutorials,5
+U079,VID658,21-08-2024 07:01,2706,85,testing qa,1,0,0,,Spain,25-34,female,Testing Qa Hub,4.9
+U079,VID420,24-08-2024 13:36,1877,77.5,mobile development,1,0,1,Awesome tutorial!,Spain,25-34,female,Mobile Development Studio,4.8
+U079,VID419,30-08-2024 03:47,7390,81.3,mobile development,1,0,0,,Spain,25-34,female,Mobile Development Studio,4.4
+U079,VID848,05-09-2024 17:07,273,39.6,product management,0,0,0,,Spain,25-34,female,Product Management Studio,2.2
+U079,VID428,12-09-2024 17:37,3912,87.8,mobile development,1,1,0,,Spain,25-34,female,Mobile Development Studio,5
+U079,VID846,13-09-2024 06:22,4892,84.2,product management,1,0,0,,Spain,25-34,female,Product Management Lab,5
+U079,VID862,22-09-2024 05:50,2856,48.2,product management,1,0,1,Could you cover this in more detail?,Spain,25-34,female,Product Management ,3.7
+U079,VID680,23-09-2024 15:03,4514,52.8,testing qa,1,0,0,,Spain,25-34,female,Testing Qa Studio,3.1
+U080,VID781,17-03-2024 16:20,834,65,embedded systems,1,0,0,,France,35-44,female,Embedded Systems Lab,4.3
+U080,VID397,22-03-2024 05:11,5760,94.4,blockchain,0,0,1,Very practical.,France,35-44,female,Blockchain Academy,5
+U080,VID927,23-03-2024 20:03,1153,67,interview prep,1,0,0,,France,35-44,female,Interview Prep Lab,3.5
+U080,VID399,01-04-2024 16:34,1576,88,blockchain,1,1,0,,France,35-44,female,Blockchain Hub,5
+U080,VID755,04-04-2024 04:49,1676,69,embedded systems,1,0,0,,France,35-44,female,Embedded Systems Academy,4
+U080,VID932,06-04-2024 02:37,1724,60.6,interview prep,1,0,1,Great explanation!,France,35-44,female,Interview Prep Hub,4.1
+U080,VID403,08-04-2024 13:05,3323,73.6,blockchain,1,0,0,,France,35-44,female,Blockchain ,4.4
+U080,VID385,08-04-2024 16:56,4180,93.2,blockchain,1,0,1,Awesome tutorial!,France,35-44,female,Blockchain Tutorials,5
+U080,VID383,16-04-2024 13:40,1256,92.9,blockchain,1,0,0,,France,35-44,female,Blockchain Tutorials,5
+U081,VID814,03-05-2024 08:15,1520,69.7,ui/ux design,1,0,0,,Canada,35-44,male,Ui/ux Design Lab,4.3
+U081,VID223,08-05-2024 07:49,3428,90.9,web development,1,0,0,,Canada,35-44,male,Web Development Hub,5
+U081,VID343,15-05-2024 13:58,6087,87.2,devops,1,0,0,,Canada,35-44,male,Devops ,5
+U081,VID821,20-05-2024 01:57,6304,62.4,ui/ux design,0,0,0,,Canada,35-44,male,Ui/ux Design Tutorials,3.4
+U081,VID224,23-05-2024 04:53,3143,95.7,web development,1,1,1,"Thanks, cleared my doubt.",Canada,35-44,male,Web Development ,5
+U081,VID218,27-05-2024 19:50,2645,83,web development,1,0,0,,Canada,35-44,male,Web Development ,5
+U081,VID840,29-05-2024 20:00,8764,83.5,ui/ux design,1,0,0,,Canada,35-44,male,Ui/ux Design Tutorials,4.7
+U081,VID939,05-06-2024 10:48,743,71.8,interview prep,1,0,1,Great explanation!,Canada,35-44,male,Interview Prep Tutorials,5
+U081,VID210,07-06-2024 06:55,3430,69.3,web development,1,1,0,,Canada,35-44,male,Web Development Academy,3.8
+U081,VID838,11-06-2024 01:37,978,75.2,ui/ux design,0,1,0,,Canada,35-44,male,Ui/ux Design Academy,4.2
+U082,VID149,01-11-2024 01:32,4543,79.9,data visualization,1,0,0,,India,25-34,male,Data Visualization Studio,4.4
+U082,VID159,04-11-2024 10:08,8122,72.3,data visualization,1,0,0,,India,25-34,male,Data Visualization Hub,5
+U082,VID486,11-11-2024 09:58,4668,82.1,system design,1,0,0,,India,25-34,male,System Design Tutorials,5
+U082,VID785,13-11-2024 22:40,3852,61.1,game development,0,0,0,,India,25-34,male,Game Development ,2.3
+U082,VID788,16-11-2024 06:37,1332,91.9,game development,0,0,0,,India,25-34,male,Game Development Hub,4.8
+U082,VID164,23-11-2024 21:48,2878,74.2,data visualization,1,0,0,,India,25-34,male,Data Visualization Studio,4.2
+U082,VID143,24-11-2024 16:56,2800,62,data visualization,0,0,0,,India,25-34,male,Data Visualization ,3.1
+U082,VID469,27-11-2024 22:37,4786,76.2,system design,1,0,0,,India,25-34,male,System Design Lab,4.2
+U082,VID155,30-11-2024 11:50,2363,45.4,data visualization,0,0,0,,India,25-34,male,Data Visualization Studio,2.5
+U083,VID608,15-09-2024 13:28,1287,100,distributed systems,1,0,1,Could you cover this in more detail?,Brazil,35-44,male,Distributed Systems Tutorials,5
+U083,VID620,19-09-2024 17:56,1112,79.1,distributed systems,1,0,0,,Brazil,35-44,male,Distributed Systems Lab,5
+U083,VID631,23-09-2024 06:25,2118,82.8,distributed systems,1,0,0,,Brazil,35-44,male,Distributed Systems Lab,5
+U083,VID622,29-09-2024 18:01,6745,90.2,distributed systems,1,0,0,,Brazil,35-44,male,Distributed Systems Studio,5
+U083,VID609,05-10-2024 09:34,3344,75.9,distributed systems,1,0,0,,Brazil,35-44,male,Distributed Systems Tutorials,3.9
+U083,VID747,09-10-2024 05:56,3402,75.2,iot,1,0,0,,Brazil,35-44,male,Iot ,4
+U083,VID735,14-10-2024 22:41,1514,93.1,iot,1,0,0,,Brazil,35-44,male,Iot Lab,5
+U083,VID740,20-10-2024 13:17,1697,86.3,iot,1,0,0,,Brazil,35-44,male,Iot Studio,4.7
+U083,VID924,23-10-2024 15:16,4461,57.4,interview prep,0,1,0,,Brazil,35-44,male,Interview Prep Studio,3.6
+U084,VID630,12-11-2024 08:39,6442,61.6,distributed systems,0,0,1,"Thanks, cleared my doubt.",United Kingdom,25-34,male,Distributed Systems ,3.5
+U084,VID341,17-11-2024 15:11,5696,56.2,devops,0,0,0,,United Kingdom,25-34,male,Devops Tutorials,3
+U084,VID353,21-11-2024 08:22,730,58.5,devops,0,0,0,,United Kingdom,25-34,male,Devops Studio,3.2
+U084,VID607,27-11-2024 03:09,11532,100,distributed systems,1,0,1,Very practical.,United Kingdom,25-34,male,Distributed Systems Studio,5
+U084,VID626,30-11-2024 09:44,3192,84,distributed systems,1,0,0,,United Kingdom,25-34,male,Distributed Systems Studio,5
+U084,VID613,05-12-2024 22:19,4874,71.2,distributed systems,1,1,0,,United Kingdom,25-34,male,Distributed Systems Hub,4.9
+U084,VID609,06-12-2024 11:23,2771,62.9,distributed systems,0,0,0,,United Kingdom,25-34,male,Distributed Systems Academy,3.2
+U084,VID888,13-12-2024 03:52,2753,59.1,linux bash,0,0,0,,United Kingdom,25-34,male,Linux Bash ,2.6
+U084,VID346,19-12-2024 18:59,2290,64.3,devops,1,1,0,,United Kingdom,25-34,male,Devops Hub,4.3
+U084,VID878,25-12-2024 16:26,3716,86.7,linux bash,1,0,0,,United Kingdom,25-34,male,Linux Bash Studio,4.9
+U084,VID619,29-12-2024 09:45,7417,77.9,distributed systems,0,1,0,,United Kingdom,25-34,male,Distributed Systems Academy,4.8
+U084,VID890,01-01-2025 00:32,1847,100,linux bash,1,0,1,Awesome tutorial!,United Kingdom,25-34,male,Linux Bash ,5
+U085,VID382,05-01-2024 16:52,1678,85.1,blockchain,1,0,0,,United States,18-24,male,Blockchain Lab,5
+U085,VID110,10-01-2024 19:38,2129,100,python,1,0,0,,United States,18-24,male,Python ,5
+U085,VID107,19-01-2024 08:23,1241,80.3,python,1,1,1,Could you cover this in more detail?,United States,18-24,male,Python Hub,5
+U085,VID116,21-01-2024 01:34,2815,91.1,python,1,0,0,,United States,18-24,male,Python Hub,5
+U085,VID086,24-01-2024 05:50,789,85.8,python,1,0,0,,United States,18-24,male,Python Hub,4.9
+U085,VID105,28-01-2024 19:12,4648,69.8,python,0,0,0,,United States,18-24,male,Python ,3.8
+U085,VID580,01-02-2024 03:13,4183,80.4,big data,1,1,0,,United States,18-24,male,Big Data Tutorials,5
+U085,VID587,04-02-2024 17:20,3174,78.7,big data,1,0,0,,United States,18-24,male,Big Data Studio,5
+U085,VID095,12-02-2024 09:03,2707,76.6,python,1,1,1,Helpful examples.,United States,18-24,male,Python ,5
+U085,VID578,15-02-2024 22:16,5112,79.4,big data,1,0,0,,United States,18-24,male,Big Data Lab,4.5
+U085,VID393,21-02-2024 00:36,8045,100,blockchain,1,0,1,Helpful examples.,United States,18-24,male,Blockchain Lab,5
+U086,VID488,15-12-2024 00:15,4041,100,system design,0,0,0,,Spain,35-44,male,System Design Lab,4.7
+U086,VID202,17-12-2024 17:07,2388,93.5,web development,1,0,0,,Spain,35-44,male,Web Development Studio,5
+U086,VID246,24-12-2024 02:47,5944,74.3,web development,0,1,0,,Spain,35-44,male,Web Development Academy,4.3
+U086,VID491,01-01-2025 04:39,5840,70.6,nlp,1,0,0,,Spain,35-44,male,Nlp Hub,4.3
+U086,VID230,03-01-2025 19:05,2840,83.1,web development,0,0,0,,Spain,35-44,male,Web Development Studio,4
+U086,VID509,09-01-2025 14:17,6482,89.5,nlp,1,0,0,,Spain,35-44,male,Nlp Hub,4.5
+U086,VID486,11-01-2025 17:22,4719,83,system design,1,0,0,,Spain,35-44,male,System Design Studio,4.6
+U086,VID215,17-01-2025 20:55,5481,82.2,web development,1,0,0,,Spain,35-44,male,Web Development Hub,4.8
+U086,VID527,26-01-2025 01:35,3588,71.9,nlp,1,0,0,,Spain,35-44,male,Nlp Studio,4.5
+U086,VID495,28-01-2025 00:21,2567,82.2,nlp,1,0,0,,Spain,35-44,male,Nlp Academy,4.7
+U087,VID478,20-02-2024 18:44,4841,88.9,system design,0,0,0,,Canada,18-24,male,System Design ,4.8
+U087,VID744,28-02-2024 15:59,1986,49.1,iot,1,0,0,,Canada,18-24,male,Iot Lab,3
+U087,VID477,02-03-2024 10:10,5315,83,system design,0,0,0,,Canada,18-24,male,System Design Hub,3.7
+U087,VID375,03-03-2024 22:57,2612,63.4,cybersecurity,0,0,0,,Canada,18-24,male,Cybersecurity Studio,3.5
+U087,VID470,11-03-2024 01:54,4421,83.5,system design,1,0,0,,Canada,18-24,male,System Design Academy,5
+U087,VID698,16-03-2024 11:02,2641,57.9,mathematics,0,0,0,,Canada,18-24,male,Mathematics Academy,2.4
+U087,VID247,24-03-2024 05:39,2707,58.5,frontend,0,0,0,,Canada,18-24,male,Frontend Lab,2.4
+U087,VID479,27-03-2024 14:20,1026,82.7,system design,1,0,0,,Canada,18-24,male,System Design Studio,4.8
+U087,VID374,05-04-2024 13:28,741,53.4,cybersecurity,0,0,0,,Canada,18-24,male,Cybersecurity ,2.2
+U087,VID685,10-04-2024 09:43,1115,65.6,mathematics,1,0,0,,Canada,18-24,male,Mathematics Hub,4
+U087,VID361,15-04-2024 08:21,2886,46,cybersecurity,0,0,0,,Canada,18-24,male,Cybersecurity ,2.2
+U087,VID700,23-04-2024 07:49,5194,100,mathematics,1,1,0,,Canada,18-24,male,Mathematics Tutorials,5
+U088,VID751,29-03-2024 11:42,6823,100,iot,0,0,0,,Japan,18-24,female,Iot Academy,4.9
+U088,VID740,04-04-2024 14:01,965,49.1,iot,0,0,0,,Japan,18-24,female,Iot Academy,2.6
+U088,VID729,12-04-2024 15:04,1540,67.7,robotics,0,0,0,,Japan,18-24,female,Robotics Lab,3.1
+U088,VID670,14-04-2024 10:55,7258,95.9,testing qa,1,0,0,,Japan,18-24,female,Testing Qa Studio,5
+U088,VID667,20-04-2024 14:05,11792,98.5,testing qa,1,0,0,,Japan,18-24,female,Testing Qa Tutorials,5
+U088,VID717,27-04-2024 18:43,4040,67.5,robotics,0,0,0,,Japan,18-24,female,Robotics Tutorials,2.9
+U088,VID716,28-04-2024 22:18,6058,90.8,robotics,0,0,0,,Japan,18-24,female,Robotics Tutorials,4.2
+U088,VID669,30-04-2024 06:41,4618,69.4,testing qa,0,0,0,,Japan,18-24,female,Testing Qa Studio,3.1
+U088,VID673,08-05-2024 00:31,2137,75.6,testing qa,1,0,0,,Japan,18-24,female,Testing Qa Hub,4.4
+U089,VID422,05-07-2024 14:35,2061,78.3,mobile development,0,1,0,,United States,35-44,male,Mobile Development Academy,5
+U089,VID656,09-07-2024 04:12,2325,51,software engineering,0,0,0,,United States,35-44,male,Software Engineering Studio,3.1
+U089,VID635,11-07-2024 15:40,4272,89.9,software engineering,1,0,0,,United States,35-44,male,Software Engineering Tutorials,5
+U089,VID426,14-07-2024 22:59,2144,75.5,mobile development,1,0,0,,United States,35-44,male,Mobile Development Academy,4.5
+U089,VID647,19-07-2024 08:04,2460,61,software engineering,1,0,0,,United States,35-44,male,Software Engineering Academy,3.9
+U089,VID424,21-07-2024 02:11,472,74.6,mobile development,1,0,0,,United States,35-44,male,Mobile Development Tutorials,3.9
+U089,VID252,22-07-2024 21:19,5092,100,frontend,1,0,0,,United States,35-44,male,Frontend Tutorials,5
+U089,VID421,28-07-2024 20:44,7352,85,mobile development,1,0,0,,United States,35-44,male,Mobile Development Academy,4.8
+U089,VID269,03-08-2024 01:02,6120,96.6,frontend,1,1,1,Could you cover this in more detail?,United States,35-44,male,Frontend Lab,5
+U089,VID423,07-08-2024 07:47,6104,90.9,mobile development,0,0,0,,United States,35-44,male,Mobile Development ,4
+U090,VID345,03-09-2024 11:05,2696,70.5,devops,1,0,0,,India,18-24,female,Devops ,4.7
+U090,VID757,04-09-2024 18:37,872,53.1,embedded systems,0,1,1,Awesome tutorial!,India,18-24,female,Embedded Systems Academy,3.6
+U090,VID334,11-09-2024 21:40,7233,100,devops,1,0,0,,India,18-24,female,Devops Hub,5
+U090,VID463,12-09-2024 06:07,697,95,algorithms,1,1,0,,India,18-24,female,Algorithms Hub,5
+U090,VID146,13-09-2024 19:12,4229,81.7,data visualization,1,0,0,,India,18-24,female,Data Visualization Lab,4.5
+U090,VID341,17-09-2024 23:38,9061,89.4,devops,1,1,0,,India,18-24,female,Devops Studio,5
+U090,VID434,26-09-2024 11:53,1536,100,algorithms,1,0,0,,India,18-24,female,Algorithms Academy,5
+U090,VID459,04-10-2024 19:58,9729,85.1,algorithms,1,0,0,,India,18-24,female,Algorithms Hub,4.7
+U090,VID338,07-10-2024 04:01,1703,64.7,devops,1,0,0,,India,18-24,female,Devops Academy,4.1
+U090,VID332,09-10-2024 14:26,6391,82.4,devops,1,0,0,,India,18-24,female,Devops Lab,4.3
+U090,VID454,16-10-2024 14:38,4476,74.9,algorithms,0,0,0,,India,18-24,female,Algorithms Tutorials,3.7
+U090,VID958,20-10-2024 01:27,2955,64.1,career guidance,1,0,0,,India,18-24,female,Career Guidance Lab,3.1
+U090,VID354,23-10-2024 07:59,4260,92.8,devops,1,0,0,,India,18-24,female,Devops Lab,5
+U091,VID351,14-11-2024 17:48,2608,64.9,devops,1,0,0,,United States,25-34,male,Devops Lab,3.9
+U091,VID297,17-11-2024 10:05,5023,74.2,backend,1,0,0,,United States,25-34,male,Backend Hub,3.8
+U091,VID292,23-11-2024 16:05,5501,96.3,backend,1,0,0,,United States,25-34,male,Backend Lab,5
+U091,VID486,28-11-2024 21:18,4901,86.2,system design,1,0,0,,United States,25-34,male,System Design Tutorials,4.9
+U091,VID354,04-12-2024 19:16,2933,63.9,devops,0,1,0,,United States,25-34,male,Devops Tutorials,4.2
+U091,VID287,10-12-2024 17:15,7326,87.4,backend,0,0,1,Could you cover this in more detail?,United States,25-34,male,Backend Tutorials,4.8
+U091,VID283,13-12-2024 04:00,2869,86.7,backend,0,1,0,,United States,25-34,male,Backend Studio,4.1
+U091,VID330,18-12-2024 00:10,693,55.1,devops,1,0,0,,United States,25-34,male,Devops Lab,4.2
+U091,VID473,21-12-2024 23:49,4380,82.5,system design,1,0,0,,United States,25-34,male,System Design Tutorials,4.3
+U091,VID290,26-12-2024 02:07,3940,74.4,backend,1,0,0,,United States,25-34,male,Backend Studio,4.5
+U091,VID343,31-12-2024 21:21,4432,63.5,devops,1,0,1,Helpful examples.,United States,25-34,male,Devops Lab,3.7
+U092,VID981,01-08-2024 16:44,4889,100,ethics in ai,1,0,0,,Australia,25-34,female,Ethics In Ai Lab,5
+U092,VID466,06-08-2024 10:38,3175,67.7,system design,0,0,0,,Australia,25-34,female,System Design Academy,3.8
+U092,VID865,08-08-2024 03:54,2560,66.6,product management,0,0,0,,Australia,25-34,female,Product Management Lab,2.9
+U092,VID843,11-08-2024 01:00,4230,87.6,product management,0,0,0,,Australia,25-34,female,Product Management ,4.5
+U092,VID465,18-08-2024 21:39,4023,46.6,system design,0,0,0,,Australia,25-34,female,System Design Academy,2
+U092,VID984,25-08-2024 20:47,4017,70.9,ethics in ai,1,0,0,,Australia,25-34,female,Ethics In Ai Hub,3.2
+U092,VID471,28-08-2024 16:51,3231,77.6,system design,1,0,0,,Australia,25-34,female,System Design ,4.7
+U092,VID859,29-08-2024 16:18,3417,88.3,product management,1,0,0,,Australia,25-34,female,Product Management Hub,5
+U092,VID1000,03-09-2024 09:22,5392,82.7,ethics in ai,1,0,0,,Australia,25-34,female,Ethics In Ai Studio,5
+U092,VID973,07-09-2024 22:53,7741,75,ethics in ai,0,0,0,,Australia,25-34,female,Ethics In Ai ,4.8
+U093,VID678,16-04-2024 17:12,1942,61,testing qa,0,0,0,,Brazil,45-54,male,Testing Qa Academy,2.6
+U093,VID261,19-04-2024 07:30,1252,53.4,frontend,0,0,0,,Brazil,45-54,male,Frontend Hub,2.8
+U093,VID665,25-04-2024 02:31,2100,87.9,testing qa,1,0,0,,Brazil,45-54,male,Testing Qa Hub,4.5
+U093,VID299,28-04-2024 19:06,1606,99.4,cloud computing,1,1,0,,Brazil,45-54,male,Cloud Computing Hub,5
+U093,VID662,29-04-2024 06:32,4806,77.9,testing qa,1,0,0,,Brazil,45-54,male,Testing Qa Lab,4.2
+U093,VID263,04-05-2024 22:17,3947,64,frontend,1,1,0,,Brazil,45-54,male,Frontend Academy,3.9
+U093,VID304,12-05-2024 04:41,1792,87.4,cloud computing,0,0,1,Great explanation!,Brazil,45-54,male,Cloud Computing Hub,4.8
+U093,VID314,16-05-2024 08:39,7771,82,cloud computing,0,0,0,,Brazil,45-54,male,Cloud Computing Academy,4.7
+U093,VID300,19-05-2024 11:21,4285,88.1,cloud computing,1,0,0,,Brazil,45-54,male,Cloud Computing Tutorials,4.8
+U093,VID666,27-05-2024 00:49,2281,58.2,testing qa,1,0,0,,Brazil,45-54,male,Testing Qa Tutorials,3.5
+U093,VID670,30-05-2024 04:38,6388,84.4,testing qa,1,0,1,"Thanks, cleared my doubt.",Brazil,45-54,male,Testing Qa ,5
+U093,VID668,01-06-2024 05:03,3111,63.5,testing qa,0,0,0,,Brazil,45-54,male,Testing Qa Lab,2.4
+U094,VID960,08-06-2024 16:43,4210,84.6,career guidance,1,0,0,,United Kingdom,35-44,female,Career Guidance Tutorials,4.7
+U094,VID948,09-06-2024 08:12,1985,69.9,career guidance,1,0,0,,United Kingdom,35-44,female,Career Guidance Studio,3.9
+U094,VID073,14-06-2024 12:30,1691,71.6,machine learning,1,0,0,,United Kingdom,35-44,female,Machine Learning Academy,4.5
+U094,VID052,23-06-2024 10:07,8863,90,machine learning,1,0,0,,United Kingdom,35-44,female,Machine Learning Hub,5
+U094,VID967,30-06-2024 22:01,2182,81,career guidance,0,0,0,,United Kingdom,35-44,female,Career Guidance Studio,3.8
+U094,VID369,04-07-2024 18:32,10339,87.7,cybersecurity,1,0,0,,United Kingdom,35-44,female,Cybersecurity ,5
+U094,VID956,08-07-2024 04:34,9404,82.8,career guidance,1,0,0,,United Kingdom,35-44,female,Career Guidance Studio,5
+U094,VID414,16-07-2024 22:38,6725,64.8,mobile development,0,1,0,,United Kingdom,35-44,female,Mobile Development ,4.5
+U094,VID321,24-07-2024 06:46,4394,84.7,cloud computing,1,1,0,,United Kingdom,35-44,female,Cloud Computing Tutorials,5
+U094,VID949,29-07-2024 00:38,818,66,career guidance,1,1,0,,United Kingdom,35-44,female,Career Guidance Academy,4.1
+U094,VID953,30-07-2024 21:45,3931,66,career guidance,1,0,0,,United Kingdom,35-44,female,Career Guidance ,3.4
+U094,VID068,07-08-2024 15:16,2865,69.5,machine learning,1,0,0,,United Kingdom,35-44,female,Machine Learning Hub,4.3
+U094,VID361,10-08-2024 04:45,2635,42,cybersecurity,0,0,0,,United Kingdom,35-44,female,Cybersecurity Studio,2.8
+U094,VID054,14-08-2024 06:08,5347,100,machine learning,1,1,0,,United Kingdom,35-44,female,Machine Learning ,5
+U095,VID613,12-05-2024 20:50,5627,82.2,distributed systems,1,0,0,,United States,25-34,male,Distributed Systems Lab,5
+U095,VID659,19-05-2024 19:53,2178,72.4,testing qa,1,1,0,,United States,25-34,male,Testing Qa ,4.8
+U095,VID681,23-05-2024 20:31,4443,55.5,testing qa,0,1,0,,United States,25-34,male,Testing Qa Hub,3.5
+U095,VID623,31-05-2024 19:35,776,88.9,distributed systems,0,1,0,,United States,25-34,male,Distributed Systems Tutorials,4.9
+U095,VID608,04-06-2024 11:41,854,66.4,distributed systems,1,0,0,,United States,25-34,male,Distributed Systems Academy,3.7
+U095,VID628,09-06-2024 13:40,2557,85.7,distributed systems,1,0,0,,United States,25-34,male,Distributed Systems Lab,5
+U095,VID767,14-06-2024 11:38,4433,83.5,embedded systems,1,0,0,,United States,25-34,male,Embedded Systems Hub,5
+U095,VID663,20-06-2024 17:52,2212,80.4,testing qa,1,0,0,,United States,25-34,male,Testing Qa ,4.8
+U095,VID668,23-06-2024 07:14,2077,42.4,testing qa,1,1,0,,United States,25-34,male,Testing Qa Hub,3.6
+U095,VID677,30-06-2024 05:23,3090,54.8,testing qa,0,0,0,,United States,25-34,male,Testing Qa Studio,3
+U095,VID385,05-07-2024 18:40,3283,73.2,blockchain,1,0,0,,United States,25-34,male,Blockchain Hub,4.6
+U095,VID621,09-07-2024 17:29,3110,76.7,distributed systems,0,1,0,,United States,25-34,male,Distributed Systems Academy,3.7
+U095,VID266,10-07-2024 05:00,2493,75,frontend,1,0,0,,United States,25-34,male,Frontend Academy,4.6
+U095,VID272,17-07-2024 07:16,1338,62.3,frontend,1,0,0,,United States,25-34,male,Frontend Hub,4.5
+U096,VID288,29-02-2024 15:22,1209,76.1,backend,1,0,1,Helpful examples.,India,25-34,male,Backend Studio,5
+U096,VID289,09-03-2024 03:59,4627,77.2,backend,1,0,0,,India,25-34,male,Backend Lab,4.8
+U096,VID525,16-03-2024 07:25,3661,78.7,nlp,1,1,0,,India,25-34,male,Nlp ,5
+U096,VID273,18-03-2024 04:48,4042,87,backend,1,0,0,,India,25-34,male,Backend Lab,4.6
+U096,VID393,25-03-2024 05:46,3668,45.6,blockchain,0,1,0,,India,25-34,male,Blockchain Studio,2.1
+U096,VID520,01-04-2024 12:45,2181,87.6,nlp,1,0,1,Awesome tutorial!,India,25-34,male,Nlp Tutorials,4.9
+U096,VID504,08-04-2024 13:37,10316,92.5,nlp,0,0,0,,India,25-34,male,Nlp Academy,4.7
+U096,VID298,16-04-2024 16:25,1390,83.5,backend,0,0,0,,India,25-34,male,Backend Tutorials,4.2
+U096,VID532,21-04-2024 06:12,3963,80.7,nlp,1,1,1,"Thanks, cleared my doubt.",India,25-34,male,Nlp ,5
+U096,VID281,24-04-2024 03:10,4612,72.4,backend,1,0,0,,India,25-34,male,Backend Studio,4.3
+U096,VID292,28-04-2024 03:01,5021,87.9,backend,1,0,0,,India,25-34,male,Backend ,5
+U097,VID698,26-09-2024 09:41,3814,83.6,mathematics,1,1,0,,Spain,18-24,male,Mathematics Tutorials,5
+U097,VID915,04-10-2024 14:28,4753,91.2,docker kubernetes,0,0,0,,Spain,18-24,male,Docker Kubernetes Studio,4
+U097,VID700,10-10-2024 15:37,3744,72.1,mathematics,1,0,0,,Spain,18-24,male,Mathematics Lab,4.4
+U097,VID686,16-10-2024 07:01,10185,88.1,mathematics,0,0,0,,Spain,18-24,male,Mathematics Lab,5
+U097,VID914,21-10-2024 05:44,3951,77.4,docker kubernetes,1,0,0,,Spain,18-24,male,Docker Kubernetes Tutorials,4.6
+U097,VID682,28-10-2024 17:59,5735,68.9,mathematics,0,0,0,,Spain,18-24,male,Mathematics Tutorials,3.4
+U097,VID899,31-10-2024 16:41,1623,96.7,docker kubernetes,1,0,0,,Spain,18-24,male,Docker Kubernetes Academy,5
+U097,VID908,02-11-2024 08:16,6240,69.1,docker kubernetes,0,1,0,,Spain,18-24,male,Docker Kubernetes Lab,3.8
+U097,VID898,09-11-2024 23:25,7629,100,docker kubernetes,1,0,0,,Spain,18-24,male,Docker Kubernetes Academy,5
+U097,VID409,14-11-2024 10:28,1255,80.3,mobile development,1,1,0,,Spain,18-24,male,Mobile Development Tutorials,4.4
+U098,VID772,05-07-2024 03:03,4265,100,embedded systems,1,0,0,,India,18-24,male,Embedded Systems ,5
+U098,VID774,06-07-2024 13:43,1918,54.9,embedded systems,1,0,0,,India,18-24,male,Embedded Systems Studio,3.6
+U098,VID573,10-07-2024 14:46,3574,80.1,computer vision,1,1,0,,India,18-24,male,Computer Vision Lab,5
+U098,VID173,18-07-2024 01:59,2169,44.5,sql databases,0,0,0,,India,18-24,male,Sql Databases Studio,2
+U098,VID769,20-07-2024 17:05,2754,86.7,embedded systems,1,0,1,Awesome tutorial!,India,18-24,male,Embedded Systems Academy,5
+U098,VID779,23-07-2024 13:14,5183,100,embedded systems,1,0,0,,India,18-24,male,Embedded Systems Academy,4.9
+U098,VID538,29-07-2024 06:03,4028,76.5,computer vision,1,0,0,,India,18-24,male,Computer Vision Hub,4.5
+U098,VID465,05-08-2024 14:45,7806,90.4,system design,1,0,1,Very practical.,India,18-24,male,System Design ,5
+U098,VID761,12-08-2024 04:15,4031,100,embedded systems,1,0,0,,India,18-24,male,Embedded Systems Lab,5
+U098,VID767,19-08-2024 11:41,4449,83.8,embedded systems,1,1,0,,India,18-24,male,Embedded Systems Lab,5
+U098,VID551,24-08-2024 01:34,4214,78.4,computer vision,1,1,0,,India,18-24,male,Computer Vision Academy,5
+U099,VID999,11-10-2024 11:14,559,70.5,ethics in ai,0,0,0,,Spain,35-44,female,Ethics In Ai ,3.4
+U099,VID991,12-10-2024 20:57,1152,76.2,ethics in ai,1,0,1,Great explanation!,Spain,35-44,female,Ethics In Ai Studio,4.4
+U099,VID690,19-10-2024 19:41,6350,96,mathematics,1,0,0,,Spain,35-44,female,Mathematics Lab,5
+U099,VID688,25-10-2024 16:38,6037,78.7,mathematics,0,0,0,,Spain,35-44,female,Mathematics Academy,3.1
+U099,VID946,30-10-2024 01:05,4615,66.5,career guidance,1,0,0,,Spain,35-44,female,Career Guidance Hub,3.9
+U099,VID997,04-11-2024 09:38,2720,74.8,ethics in ai,1,0,0,,Spain,35-44,female,Ethics In Ai Tutorials,4.8
+U099,VID684,06-11-2024 15:42,3001,100,mathematics,1,0,0,,Spain,35-44,female,Mathematics Lab,5
+U099,VID982,10-11-2024 14:37,1929,62,ethics in ai,1,0,0,,Spain,35-44,female,Ethics In Ai ,3.7
+U099,VID978,16-11-2024 16:51,3545,88.9,ethics in ai,1,0,1,Awesome tutorial!,Spain,35-44,female,Ethics In Ai Tutorials,5
+U099,VID962,22-11-2024 17:13,2993,90.6,career guidance,0,0,1,Helpful examples.,Spain,35-44,female,Career Guidance Studio,4.6
+U099,VID313,29-11-2024 17:30,4109,64.6,cloud computing,0,0,0,,Spain,35-44,female,Cloud Computing Hub,3.8
+U099,VID697,03-12-2024 10:43,1103,61.5,mathematics,0,0,0,,Spain,35-44,female,Mathematics Lab,2.7
+U100,VID739,10-01-2024 19:24,4030,59.1,iot,0,1,0,,Spain,25-34,female,Iot Tutorials,2.9
+U100,VID832,17-01-2024 01:50,2804,89.5,ui/ux design,1,0,0,,Spain,25-34,female,Ui/ux Design ,5
+U100,VID824,20-01-2024 13:01,1247,61.5,ui/ux design,1,0,0,,Spain,25-34,female,Ui/ux Design Tutorials,3.8
+U100,VID881,23-01-2024 04:24,7264,75.4,linux bash,1,0,0,,Spain,25-34,female,Linux Bash Academy,4.3
+U100,VID446,31-01-2024 02:49,2061,59.3,algorithms,0,0,0,,Spain,25-34,female,Algorithms Tutorials,3.5
+U100,VID871,06-02-2024 14:52,6938,70.7,linux bash,1,0,0,,Spain,25-34,female,Linux Bash Studio,4.4
+U100,VID879,08-02-2024 07:43,4305,79.9,linux bash,1,1,1,Awesome tutorial!,Spain,25-34,female,Linux Bash Tutorials,5
+U100,VID890,09-02-2024 22:05,1387,75.1,linux bash,0,0,0,,Spain,25-34,female,Linux Bash Studio,3.5
+U100,VID889,15-02-2024 20:38,978,81.3,linux bash,1,1,1,"Thanks, cleared my doubt.",Spain,25-34,female,Linux Bash Studio,5
+U100,VID833,22-02-2024 20:47,521,78,ui/ux design,0,0,0,,Spain,25-34,female,Ui/ux Design ,3.6
+U100,VID733,29-02-2024 10:29,2713,61.2,iot,1,0,0,,Spain,25-34,female,Iot Academy,3.9
+U100,VID814,06-03-2024 11:56,1928,88.4,ui/ux design,1,0,0,,Spain,25-34,female,Ui/ux Design Hub,5
+U100,VID884,11-03-2024 07:08,10223,99.1,linux bash,1,0,0,,Spain,25-34,female,Linux Bash Studio,5
